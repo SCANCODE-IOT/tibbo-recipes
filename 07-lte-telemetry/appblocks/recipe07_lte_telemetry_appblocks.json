@@ -1893,19 +1893,20 @@
    }
   },
   {
-   "id": "tibbit_10",
+   "id": "tibbit_33",
    "settings": {
-    "ID": "mvp2i0600d1dfor",
-    "SOCKET": "9",
-    "TIBBIT": "10",
-    "PLATFORM": ""
+    "ID": "mwo1e3mpcp2lcqv1sz",
+    "SOCKET": "11",
+    "TIBBIT": "33",
+    "PLATFORM": "",
+    "PF": "0"
    }
   },
   {
    "id": "tibbit_18",
    "settings": {
     "ID": "mvp2i06d8ufn80g",
-    "SOCKET": "10",
+    "SOCKET": "12",
     "TIBBIT": "18",
     "PLATFORM": ""
    }
@@ -1914,13 +1915,13 @@
    "id": "tibbit_00_3",
    "settings": {
     "ID": "mvp2i06qux0l35d",
-    "SOCKET": "11",
+    "SOCKET": "9",
     "TIBBIT": "00_3",
     "PLATFORM": "",
-    "NAME": "T00_3_S11",
-    "L1NAME": "T00_3_S11_L1",
+    "NAME": "T00_3_S9",
+    "L1NAME": "T00_3_S9_L1",
     "L1MODE": "0",
-    "L2NAME": "T00_3_S11_L2",
+    "L2NAME": "T00_3_S9_L2",
     "L2MODE": "0"
    }
   },
@@ -1928,7 +1929,7 @@
    "id": "tibbit_29",
    "settings": {
     "ID": "mvp2i073w362uey",
-    "SOCKET": "12",
+    "SOCKET": "10",
     "TIBBIT": "29",
     "PLATFORM": "",
     "TEMP_NAME": "cabinet_temp"

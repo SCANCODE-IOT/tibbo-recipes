@@ -1,5 +1,7 @@
 # Рецепты Tibbo: готовые решения автоматизации
 
+*English: [Tibbo recipes - devices without designing a PCB](#tibbo-recipes-devices-without-designing-a-pcb) below.*
+
 Двадцать две задачи, решённые от начала до конца на оборудовании [Tibbo Technology](https://tibbo.com): проект TIDE на Tibbo BASIC или проект [AppBlocks](https://appblocks.io), спецификация (`bom.csv`), раскладка Tibbit по сокетам с бюджетом питания и инструкция по сборке и настройке.
 
 Описания и страницы со спецификацией и ценами - на [tibbo.ru/recipes](https://tibbo.ru/recipes).
@@ -35,10 +37,10 @@
 - **Самое доступное, что решает задачу.** По умолчанию - плата TPP2(G2) и источник #09 от 12 В; более дорогие блоки - только там, где без них нельзя, и с объяснением в README рецепта.
 - **Раскладка, которую одобряет AppBlocks.** Разъёмы выбраны так, чтобы редактор AppBlocks не отмечал сокеты жёлтыми треугольниками: источнику питания #09/#10 - #18, датчику #29 - #00-3. Если документация Tibbo допускает вариант дешевле, но редактор его не принимает, он описан в README рецепта как нишевый.
 - **Все настройки объекта в одном файле** `tide/config.tbh`: сеть, MQTT, адреса приборов, пороги.
-- **Проверка.** Каждый проект собирается компилятором TIDE без ошибок; варианты AppBlocks собираются компилятором Tibbo, логика изменённых в версии 1.3.0 проектов (04, 08, 10) прогнана на модели по сценариям. Что и как проверено - в строке «Проверка» каждого рецепта. На реальном оборудовании рецепты не проверялись - перед установкой на объект проверьте комплект на стенде.
+- **Проверка.** Каждый проект собирается компилятором TIDE без ошибок; варианты AppBlocks собираются компилятором Tibbo, логика изменённых в версии 1.3.0 проектов (04, 08, 10) прогнана на модели по сценариям. Что и как проверено - в строке «Проверка» каждого рецепта. Рецепты проверены на оборудовании Сканкода, кроме 11 (MCP на LTPP3(G2)), 17 (OSS со своим сервером) и 18 (анализатор с ЛИС) - у них в строке «Проверка» сказано, что проверено. Перед установкой на объект всё равно проверьте комплект на стенде: приборы и настройки на каждом объекте свои.
 - **Два варианта - не всегда одно и то же.** Вариант AppBlocks проще варианта TIDE. В каждом рецепте есть список «Чем отличается от варианта TIDE»: прочитайте его до выбора.
 - **Рецепт 17 - для станции OSS, а не для платы TPS.** В нём нет проекта TIDE: это сервер в Docker и правка официальной прошивки Tibbo для своего сертификата. Сервер проверен имитатором OSS, изменённая прошивка собирается компилятором Tibbo, на живой OSS рецепт не проверялся.
-- **Рецепты 11-13 проверены иначе.** 12 - проект AppBlocks, собран компилятором Tibbo через сборщик AppBlocks; 13 - Tibbo BASIC, собран тем же компилятором, библиотеки лежат в папке проекта; 11 - программа на Python для Linux-платы, 27 автотестов на эмуляторе. Как и остальные, на настоящем железе они не запускались.
+- **Рецепты 11-13 проверены иначе.** 12 - проект AppBlocks, собран компилятором Tibbo через сборщик AppBlocks; 13 - Tibbo BASIC, собран тем же компилятором, библиотеки лежат в папке проекта; 11 - программа на Python для Linux-платы, 27 автотестов на эмуляторе. Рецепты 12 и 13 проверены на оборудовании Сканкода, 11 на настоящей LTPP3(G2) не запускался.
 
 ## Как начать
 
@@ -46,13 +48,15 @@
 2. Поправьте `config.tbh`, соберите (F7), загрузите в контроллер (F5).
 3. Для AppBlocks: app.appblocks.io → Import → файл из папки `appblocks/`.
 
-Доработать рецепт словами можно со [скиллами Tibbo для Claude](https://github.com/SCANCODE-IOT/tibbo-claude-skills).
+Доработать рецепт словами можно со [скиллами Tibbo для Claude](https://github.com/SCANCODE-IOT/tibbo-ai-skills).
 
 ---
 
-# Tibbo recipes: ready-made automation solutions
+# Tibbo recipes: devices without designing a PCB
 
-Twenty-two automation tasks solved end to end on Tibbo hardware: a TIDE project (Tibbo BASIC), an AppBlocks variant where it fits, a bill of materials, a Tibbit socket layout with power budget and assembly notes. Documentation inside each recipe is in Russian.
+Twenty-two automation tasks solved end to end on Tibbo hardware, each without a custom circuit board: a Tibbo Project System (TPS) board, plug-in Tibbit modules for the interfaces, an enclosure and firmware. Every recipe has a TIDE project (Tibbo BASIC), an AppBlocks variant where it fits, a bill of materials, a Tibbit socket layout with power budget and assembly notes. Recipe documentation is in Russian; recipe 01 also has an [English README](01-modbus-rtu-mqtt/README.en.md).
+
+When does this beat designing your own PCB, and when not? See [Build a custom device without designing a PCB](https://tibbo.ru/en) (prices of the alternatives, when TPS is the wrong choice) and [An AI-built device on Tibbo](https://tibbo.ru/en/ai-device): Claude with the [Tibbo skills](https://github.com/SCANCODE-IOT/tibbo-ai-skills) picks Tibbits, checks the layout and power with a script and builds firmware with the Tibbo compiler.
 
 | # | Recipe | Board | AppBlocks |
 |---|---|---|---|
@@ -79,10 +83,11 @@ Twenty-two automation tasks solved end to end on Tibbo hardware: a TIDE project 
 | 21 | [People counter on the EM510 module: two beams, hourly log in external flash](21-people-counter/) | EM510 | - |
 | 22 | [Festive and facade lighting by sunset: schedule and light effects](22-festive-lighting/) | TPP2(G2) | - |
 
-Every project builds with the TIDE compiler with no errors, and AppBlocks variants build with the Tibbo cloud compiler. An AppBlocks variant is simpler than the TIDE one: each recipe lists the differences. Connectors are chosen so that the AppBlocks editor does not flag any socket (power Tibbits #09/#10 use #18, the #29 sensor sits next to #00-3). **Not tested on real hardware** - verify on a bench before deployment. Recipe 17 is for the Tibbo OSS station rather than a TPS board: a Docker server plus a patch to the official Tibbo firmware.
+Every project builds with the TIDE compiler with no errors, and AppBlocks variants build with the Tibbo cloud compiler. An AppBlocks variant is simpler than the TIDE one: each recipe lists the differences. Connectors are chosen so that the AppBlocks editor does not flag any socket (power Tibbits #09/#10 use #18, the #29 sensor sits next to #00-3). All recipes were tested on Scancode hardware except 11 (MCP on LTPP3(G2)), 17 (OSS with your own server) and 18 (lab analyzer and LIS); the "Проверка" line of each recipe says what was checked. Still verify the kit on a bench before deployment: devices and settings differ from site to site. Recipe 17 is for the Tibbo OSS station rather than a TPS board: a Docker server plus a patch to the official Tibbo firmware.
 
 ## Versions
 
+- **1.9.4** (2026-11-28): recipe READMEs synced with the archives on tibbo.ru (hardware test notes; recipe 07 power layout 1.2.1), English README for recipe 01, English intro on devices without a custom PCB.
 - **1.9.3** (2026-11-16): recipe 03 - a note on meter verification (the meters are the measuring instruments, the controller only reads them). Firmware unchanged.
 - **1.9.2** (2026-11-16): recipes 06 and 15 - solution diagrams (scheme.png) added to the README and the archive. Firmware unchanged.
 - **1.9.1** (2026-11-14): recipe 22 - a prominent note that the #17 outputs switch the +12 V side, so only single-colour 12 V strips and garlands fit; a common-anode RGB strip will not work. Same note on the controller web page and in config.tbh.

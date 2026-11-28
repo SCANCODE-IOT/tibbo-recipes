@@ -62,8 +62,9 @@ sub on_sys_init()
 		in_pub(i) = 255
 	next i
 
-	'#29 в S12 (линии сокета S11): температура в шкафу
-	if tbt29_init("TEMP", NO, PL_IO_NUM_34, PL_IO_NUM_35, t_ch) = TBT29_OK then
+	'#29 в S10 (линии сокета S9 через #00-3): температура в шкафу.
+	'Линии S11 (34, 35, 5, 21) - у источника #33 (-SDWN, -PF): их не трогаем
+	if tbt29_init("TEMP", NO, PL_IO_NUM_32, PL_IO_NUM_33, t_ch) = TBT29_OK then
 		t_ok = YES
 	else
 		dbg("Tibbit #29 not found")
