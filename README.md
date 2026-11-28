@@ -87,6 +87,7 @@ Every project builds with the TIDE compiler with no errors, and AppBlocks varian
 
 ## Versions
 
+- **1.9.5** (2026-11-28): bom.csv of the 14 recipes with the TPB2 enclosure (01-05, 07-10, 12-14, 16, 22) lists the DMK1000 DIN-rail mounting kit as a separate line; TPB2-KIT is now just "Корпус". Same files as in the archives on tibbo.ru. Firmware unchanged.
 - **1.9.4** (2026-11-28): recipe READMEs synced with the archives on tibbo.ru (hardware test notes; recipe 07 power layout 1.2.1), English README for recipe 01, English intro on devices without a custom PCB.
 - **1.9.3** (2026-11-16): recipe 03 - a note on meter verification (the meters are the measuring instruments, the controller only reads them). Firmware unchanged.
 - **1.9.2** (2026-11-16): recipes 06 and 15 - solution diagrams (scheme.png) added to the README and the archive. Firmware unchanged.

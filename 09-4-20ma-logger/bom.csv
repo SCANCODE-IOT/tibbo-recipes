@@ -1,6 +1,7 @@
 Артикул;Наименование;Кол-во;Назначение;Страница в каталоге
 TPP2-GEN2;Плата TPP2(G2), Tibbo Project PCB Size 2 Gen 2;1;Контроллер;https://tibbo.ru/products/tpp2-gen2
-TPB2-KIT;Корпус TPB2 для TPP2;1;Корпус на DIN-рейку;https://tibbo.ru/products/tpb2-kit
+TPB2-KIT;Корпус TPB2 для TPP2;1;Корпус;https://tibbo.ru/products/tpb2-kit
+DMK1000;Комплект DMK1000 для монтажа на DIN-рейку;1;Крепление корпуса TPB2 на DIN-рейку;
 #13 (M1S);Tibbit #13: четырёхканальный АЦП ±10 В;1;Сокет S1 - входы датчиков;https://tibbo.ru/products/tibbit-13-m1s
 #20 (C2);Tibbit #20: колодка на 9 клемм;1;S2+S4 - клеммы входов;https://tibbo.ru/products/tibbit-20-c2
 #12 (M1S);Tibbit #12: источник ±15 В;1;Сокет S9 - питание АЦП #13;https://tibbo.ru/products/tibbit-12-m1s
