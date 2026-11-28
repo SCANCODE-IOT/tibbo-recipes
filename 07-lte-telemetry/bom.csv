@@ -1,6 +1,7 @@
 Артикул;Наименование;Кол-во;Назначение;Страница в каталоге
 TPP2-GEN2;Плата TPP2(G2), Tibbo Project PCB Size 2 Gen 2;1;Контроллер;https://tibbo.ru/products/tpp2-gen2
-TPB2-KIT;Корпус TPB2 для TPP2;1;Корпус на DIN-рейку;https://tibbo.ru/products/tpb2-kit
+TPB2-KIT;Корпус TPB2 для TPP2;1;Корпус;https://tibbo.ru/products/tpb2-kit
+DMK1000;Комплект DMK1000 для монтажа на DIN-рейку;1;Крепление корпуса TPB2 на DIN-рейку;
 #45-2 (H2);Tibbit #45-2: модем LTE (диапазоны B1, B3, B7, B8, B20);1;Сокеты S1-S4 - сотовая связь;https://tibbo.ru/products/tibbit-45-2-h2
 #54 (M1S);Tibbit #54: четыре входа «сухой контакт»;1;Сокет S5 - входы;https://tibbo.ru/products/tibbit-54-m1s
 #20 (C2);Tibbit #20: колодка на 9 клемм;1;S6+S8 - клеммы входов;https://tibbo.ru/products/tibbit-20-c2
