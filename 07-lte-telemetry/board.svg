@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 80 777 1367" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">
-<rect width="837" height="1543" fill="#FFFFFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 80 777 1386" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="837" height="1581" fill="#FFFFFF"/>
 <rect x="75" y="128" width="742" height="736" fill="#17B884"/>
-<text transform="translate(797,496.0) rotate(-90)" fill="#fff" font-size="26" font-weight="800" text-anchor="middle">TPP2W(G2)</text>
+<text transform="translate(797,496.0) rotate(-90)" fill="#fff" font-size="26" font-weight="800" text-anchor="middle">TPP2(G2)</text>
 <rect x="205" y="92" width="122" height="162" fill="#1E9AD6"/><rect x="216" y="108" width="100" height="132" fill="#14324D"/>
 <text x="266" y="180" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">RJ45</text>
 <rect x="132" y="92" width="64" height="64" fill="#14A57A" stroke="#fff" stroke-width="2"/>
@@ -51,33 +51,33 @@ PWRKEY: S3.B → PL_IO_NUM_10_RX1
 RESET: S3.C → PL_IO_NUM_1
 STATUS: S3.D → PL_IO_NUM_17_INT1
 Потребление: +5V 500 мА</title>
-<rect x="200" y="502" width="266" height="273" rx="3" fill="#2F8FE3"/>
-<rect x="214.4" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="214.4" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="235.2" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="235.2" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="256.1" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="256.1" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="276.9" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="276.9" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="297.8" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="297.8" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="318.6" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="318.6" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="339.4" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="339.4" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="360.2" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="360.2" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="381.1" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="381.1" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="401.9" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="401.9" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="422.8" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="422.8" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="443.6" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
-<rect x="443.6" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="200" y="502" width="266" height="273" rx="3" fill="#3D9FE8"/>
+<rect x="214.4" y="509" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="214.4" y="757" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="235.2" y="509" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="235.2" y="757" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="256.1" y="509" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="256.1" y="757" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="276.9" y="509" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="276.9" y="757" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="297.8" y="509" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="297.8" y="757" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="318.6" y="509" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="318.6" y="757" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="339.4" y="509" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="339.4" y="757" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="360.2" y="509" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="360.2" y="757" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="381.1" y="509" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="381.1" y="757" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="401.9" y="509" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="401.9" y="757" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="422.8" y="509" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="422.8" y="757" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="443.6" y="509" width="8" height="11" fill="#2D75AB" opacity=".75"/>
+<rect x="443.6" y="757" width="8" height="11" fill="#2D75AB" opacity=".75"/>
 <path d="M227,527 H453 V750 H213 V541 Z" fill="#141414"/>
-<path d="M213,541 L227,527 V541 Z" fill="#2F8FE3"/>
+<path d="M213,541 L227,527 V541 Z" fill="#3D9FE8"/>
 <g transform="translate(333.0,638.5) rotate(-90)">
 <text x="-103.5" y="110.0" fill="#fff" font-size="34" font-weight="800">#45_2</text>
 <text x="-103.5" y="74.0" fill="#fff" font-size="10.5" font-weight="600">LTE (4G) MODEM (E)</text>
@@ -98,8 +98,8 @@ STATUS: S3.D → PL_IO_NUM_17_INT1
 <rect x="93.5" y="84.5" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
 <text x="89.5" y="93.5" fill="#fff" font-size="8.5" text-anchor="end">STATUS</text>
 </g>
-<rect x="197" y="782" width="272" height="124" fill="#EE6A2C"/>
-<rect x="197" y="894" width="272" height="12" fill="#B8461A"/>
+<rect x="197" y="782" width="272" height="124" fill="#3D9FE8"/>
+<rect x="197" y="894" width="272" height="12" fill="#2D75AB"/>
 </g>
 <g><title>#54 Four dry contact inputs (M1S)
 Сокеты: S5
@@ -108,19 +108,19 @@ STATUS: S3.D → PL_IO_NUM_17_INT1
 -IN3: S5.C → PL_IO_NUM_2
 -IN4: S5.D → PL_IO_NUM_18_INT2
 Потребление: +5V 40 мА</title>
-<rect x="476" y="502" width="128" height="273" rx="3" fill="#8CC63F"/>
-<rect x="491.2" y="509" width="8" height="11" fill="#5E9A18" opacity=".75"/>
-<rect x="491.2" y="757" width="8" height="11" fill="#5E9A18" opacity=".75"/>
-<rect x="513.6" y="509" width="8" height="11" fill="#5E9A18" opacity=".75"/>
-<rect x="513.6" y="757" width="8" height="11" fill="#5E9A18" opacity=".75"/>
-<rect x="536.0" y="509" width="8" height="11" fill="#5E9A18" opacity=".75"/>
-<rect x="536.0" y="757" width="8" height="11" fill="#5E9A18" opacity=".75"/>
-<rect x="558.4" y="509" width="8" height="11" fill="#5E9A18" opacity=".75"/>
-<rect x="558.4" y="757" width="8" height="11" fill="#5E9A18" opacity=".75"/>
-<rect x="580.8" y="509" width="8" height="11" fill="#5E9A18" opacity=".75"/>
-<rect x="580.8" y="757" width="8" height="11" fill="#5E9A18" opacity=".75"/>
+<rect x="476" y="502" width="128" height="273" rx="3" fill="#9CCB55"/>
+<rect x="491.2" y="509" width="8" height="11" fill="#73963E" opacity=".75"/>
+<rect x="491.2" y="757" width="8" height="11" fill="#73963E" opacity=".75"/>
+<rect x="513.6" y="509" width="8" height="11" fill="#73963E" opacity=".75"/>
+<rect x="513.6" y="757" width="8" height="11" fill="#73963E" opacity=".75"/>
+<rect x="536.0" y="509" width="8" height="11" fill="#73963E" opacity=".75"/>
+<rect x="536.0" y="757" width="8" height="11" fill="#73963E" opacity=".75"/>
+<rect x="558.4" y="509" width="8" height="11" fill="#73963E" opacity=".75"/>
+<rect x="558.4" y="757" width="8" height="11" fill="#73963E" opacity=".75"/>
+<rect x="580.8" y="509" width="8" height="11" fill="#73963E" opacity=".75"/>
+<rect x="580.8" y="757" width="8" height="11" fill="#73963E" opacity=".75"/>
 <path d="M503,527 H591 V750 H489 V541 Z" fill="#141414"/>
-<path d="M489,541 L503,527 V541 Z" fill="#8CC63F"/>
+<path d="M489,541 L503,527 V541 Z" fill="#9CCB55"/>
 <g transform="translate(540.0,638.5) rotate(-90)">
 <text x="-103.5" y="41.0" fill="#fff" font-size="30" font-weight="800">#54</text>
 <text x="-41.7" y="26.0" fill="#fff" font-size="10.5" font-weight="600">FOUR DRY</text>
@@ -137,65 +137,31 @@ STATUS: S3.D → PL_IO_NUM_17_INT1
 </g>
 <g><title>#20 Nine terminal blocks (C2)
 Сокеты: S6, S8</title>
-<rect x="473" y="782" width="272" height="124" fill="#EE6A2C"/>
-<rect x="473" y="894" width="272" height="12" fill="#B8461A"/>
+<rect x="473" y="782" width="272" height="124" fill="#F47A3E"/>
+<rect x="473" y="894" width="272" height="12" fill="#B45A2D"/>
 <rect x="483" y="802" width="252" height="78" rx="3" fill="#141414"/>
 <text x="727" y="832" fill="#fff" font-size="24" font-weight="800" text-anchor="end">#20</text>
 <text x="491" y="852" fill="#fff" font-size="10.5" font-weight="600">NINE TERMINAL BLOCKS</text>
 </g>
-<g><title>#10 Medium-power 5V supply, 12V input (M1T)
-Сокеты: S9
-SDWN: S9.A → PL_IO_NUM_32
-Выдаёт: +5V 1100 мА</title>
-<rect x="614" y="217" width="128" height="273" rx="3" fill="#F2C230"/>
-<rect x="629.2" y="224" width="8" height="11" fill="#C99A00" opacity=".75"/>
-<rect x="629.2" y="472" width="8" height="11" fill="#C99A00" opacity=".75"/>
-<rect x="651.6" y="224" width="8" height="11" fill="#C99A00" opacity=".75"/>
-<rect x="651.6" y="472" width="8" height="11" fill="#C99A00" opacity=".75"/>
-<rect x="674.0" y="224" width="8" height="11" fill="#C99A00" opacity=".75"/>
-<rect x="674.0" y="472" width="8" height="11" fill="#C99A00" opacity=".75"/>
-<rect x="696.4" y="224" width="8" height="11" fill="#C99A00" opacity=".75"/>
-<rect x="696.4" y="472" width="8" height="11" fill="#C99A00" opacity=".75"/>
-<rect x="718.8" y="224" width="8" height="11" fill="#C99A00" opacity=".75"/>
-<rect x="718.8" y="472" width="8" height="11" fill="#C99A00" opacity=".75"/>
-<path d="M641,242 H729 V465 H627 V256 Z" fill="#141414"/>
-<path d="M627,256 L641,242 V256 Z" fill="#F2C230"/>
-<g transform="translate(678.0,353.5) rotate(90)">
-<text x="-103.5" y="41.0" fill="#fff" font-size="30" font-weight="800">#10</text>
-<text x="-41.7" y="13.0" fill="#fff" font-size="10.5" font-weight="600">MEDIUM-POWER</text>
-<text x="-41.7" y="26.0" fill="#fff" font-size="10.5" font-weight="600">5V SUPPLY, 12V</text>
-<text x="-41.7" y="39.0" fill="#fff" font-size="10.5" font-weight="600">INPUT</text>
-<rect x="93.5" y="-39.0" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
-<text x="89.5" y="-30.0" fill="#fff" font-size="8.5" text-anchor="end">SDWN</text>
-</g>
-</g>
-<g><title>#18 Power input (C1)
-Сокеты: S10</title>
-<rect x="611" y="86" width="134" height="124" fill="#EE6A2C"/>
-<rect x="611" y="86" width="134" height="12" fill="#B8461A"/>
-<rect x="621" y="108" width="114" height="78" rx="3" fill="#141414"/>
-<text x="727" y="138" fill="#fff" font-size="24" font-weight="800" text-anchor="end">#18</text>
-<text x="629" y="158" fill="#fff" font-size="10.5" font-weight="600">POWER INPUT</text>
-</g>
 <g><title>#00_3 Two direct I/O lines, +5V power, ground (M1S)
-Сокеты: S11
-LN1: S11.A → PL_IO_NUM_34
-LN2: S11.B → PL_IO_NUM_35
+Сокеты: S9
+LN1: S9.A → PL_IO_NUM_32
+LN2: S9.B → PL_IO_NUM_33
 Потребление: +5V 20 мА</title>
-<rect x="476" y="217" width="128" height="273" rx="3" fill="#C3C6C8"/>
-<rect x="491.2" y="224" width="8" height="11" fill="#8E9295" opacity=".75"/>
-<rect x="491.2" y="472" width="8" height="11" fill="#8E9295" opacity=".75"/>
-<rect x="513.6" y="224" width="8" height="11" fill="#8E9295" opacity=".75"/>
-<rect x="513.6" y="472" width="8" height="11" fill="#8E9295" opacity=".75"/>
-<rect x="536.0" y="224" width="8" height="11" fill="#8E9295" opacity=".75"/>
-<rect x="536.0" y="472" width="8" height="11" fill="#8E9295" opacity=".75"/>
-<rect x="558.4" y="224" width="8" height="11" fill="#8E9295" opacity=".75"/>
-<rect x="558.4" y="472" width="8" height="11" fill="#8E9295" opacity=".75"/>
-<rect x="580.8" y="224" width="8" height="11" fill="#8E9295" opacity=".75"/>
-<rect x="580.8" y="472" width="8" height="11" fill="#8E9295" opacity=".75"/>
-<path d="M503,242 H591 V465 H489 V256 Z" fill="#141414"/>
-<path d="M489,256 L503,242 V256 Z" fill="#C3C6C8"/>
-<g transform="translate(540.0,353.5) rotate(90)">
+<rect x="614" y="217" width="128" height="273" rx="3" fill="#DCD6CC"/>
+<rect x="629.2" y="224" width="8" height="11" fill="#A29E96" opacity=".75"/>
+<rect x="629.2" y="472" width="8" height="11" fill="#A29E96" opacity=".75"/>
+<rect x="651.6" y="224" width="8" height="11" fill="#A29E96" opacity=".75"/>
+<rect x="651.6" y="472" width="8" height="11" fill="#A29E96" opacity=".75"/>
+<rect x="674.0" y="224" width="8" height="11" fill="#A29E96" opacity=".75"/>
+<rect x="674.0" y="472" width="8" height="11" fill="#A29E96" opacity=".75"/>
+<rect x="696.4" y="224" width="8" height="11" fill="#A29E96" opacity=".75"/>
+<rect x="696.4" y="472" width="8" height="11" fill="#A29E96" opacity=".75"/>
+<rect x="718.8" y="224" width="8" height="11" fill="#A29E96" opacity=".75"/>
+<rect x="718.8" y="472" width="8" height="11" fill="#A29E96" opacity=".75"/>
+<path d="M641,242 H729 V465 H627 V256 Z" fill="#141414"/>
+<path d="M627,256 L641,242 V256 Z" fill="#DCD6CC"/>
+<g transform="translate(678.0,353.5) rotate(90)">
 <text x="-103.5" y="41.0" fill="#fff" font-size="30" font-weight="800">#00_3</text>
 <text x="-103.5" y="-4.0" fill="#fff" font-size="10.5" font-weight="600">TWO DIRECT I/O LINES,</text>
 <text x="-103.5" y="9.0" fill="#fff" font-size="10.5" font-weight="600">+5V POWER, GROUND</text>
@@ -206,14 +172,54 @@ LN2: S11.B → PL_IO_NUM_35
 </g>
 </g>
 <g><title>#29 Ambient temperature meter (C1)
-Сокеты: S12
+Сокеты: S10
 Потребление: +5V 2 мА</title>
-<rect x="473" y="86" width="134" height="124" fill="#EE6A2C"/>
-<rect x="473" y="86" width="134" height="12" fill="#B8461A"/>
+<rect x="611" y="86" width="134" height="124" fill="#9CCB55"/>
+<rect x="611" y="86" width="134" height="12" fill="#73963E"/>
+<rect x="621" y="108" width="114" height="78" rx="3" fill="#141414"/>
+<text x="727" y="138" fill="#fff" font-size="24" font-weight="800" text-anchor="end">#29</text>
+<text x="629" y="158" fill="#fff" font-size="10.5" font-weight="600">AMBIENT</text>
+<text x="629" y="171" fill="#fff" font-size="10.5" font-weight="600">TEMPERATURE</text>
+</g>
+<g><title>#33 Wide input range power supply (M1T)
+Сокеты: S11
+5V: S11.A → PL_IO_NUM_34
+-SDWN: S11.B → PL_IO_NUM_35
+-PF: S11.C → PL_IO_NUM_5
+Выдаёт: +5V 1500 мА</title>
+<rect x="476" y="217" width="128" height="273" rx="3" fill="#F2C437"/>
+<rect x="491.2" y="224" width="8" height="11" fill="#B39128" opacity=".75"/>
+<rect x="491.2" y="472" width="8" height="11" fill="#B39128" opacity=".75"/>
+<rect x="513.6" y="224" width="8" height="11" fill="#B39128" opacity=".75"/>
+<rect x="513.6" y="472" width="8" height="11" fill="#B39128" opacity=".75"/>
+<rect x="536.0" y="224" width="8" height="11" fill="#B39128" opacity=".75"/>
+<rect x="536.0" y="472" width="8" height="11" fill="#B39128" opacity=".75"/>
+<rect x="558.4" y="224" width="8" height="11" fill="#B39128" opacity=".75"/>
+<rect x="558.4" y="472" width="8" height="11" fill="#B39128" opacity=".75"/>
+<rect x="580.8" y="224" width="8" height="11" fill="#B39128" opacity=".75"/>
+<rect x="580.8" y="472" width="8" height="11" fill="#B39128" opacity=".75"/>
+<path d="M503,242 H591 V465 H489 V256 Z" fill="#141414"/>
+<path d="M489,256 L503,242 V256 Z" fill="#F2C437"/>
+<g transform="translate(540.0,353.5) rotate(90)">
+<text x="-103.5" y="41.0" fill="#fff" font-size="30" font-weight="800">#33</text>
+<text x="-41.7" y="13.0" fill="#fff" font-size="10.5" font-weight="600">WIDE INPUT</text>
+<text x="-41.7" y="26.0" fill="#fff" font-size="10.5" font-weight="600">RANGE POWER</text>
+<text x="-41.7" y="39.0" fill="#fff" font-size="10.5" font-weight="600">SUPPLY</text>
+<rect x="93.5" y="-39.0" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="-30.0" fill="#fff" font-size="8.5" text-anchor="end">5V</text>
+<rect x="93.5" y="-11.7" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="-2.7" fill="#fff" font-size="8.5" text-anchor="end">-SDWN</text>
+<rect x="93.5" y="15.7" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="24.7" fill="#fff" font-size="8.5" text-anchor="end">-PF</text>
+</g>
+</g>
+<g><title>#18 Power input (C1)
+Сокеты: S12</title>
+<rect x="473" y="86" width="134" height="124" fill="#F47A3E"/>
+<rect x="473" y="86" width="134" height="12" fill="#B45A2D"/>
 <rect x="483" y="108" width="114" height="78" rx="3" fill="#141414"/>
-<text x="589" y="138" fill="#fff" font-size="24" font-weight="800" text-anchor="end">#29</text>
-<text x="491" y="158" fill="#fff" font-size="10.5" font-weight="600">AMBIENT</text>
-<text x="491" y="171" fill="#fff" font-size="10.5" font-weight="600">TEMPERATURE</text>
+<text x="589" y="138" fill="#fff" font-size="24" font-weight="800" text-anchor="end">#18</text>
+<text x="491" y="158" fill="#fff" font-size="10.5" font-weight="600">POWER INPUT</text>
 </g>
 <text x="75" y="934" font-size="18" font-weight="800" fill="#222">Подключение к CPU</text>
 <text x="75" y="960" font-size="12" font-weight="700" fill="#666">Сокет</text>
@@ -223,7 +229,7 @@ LN2: S11.B → PL_IO_NUM_35
 <text x="627" y="960" font-size="12" font-weight="700" fill="#666">UART · +5 В</text>
 <line x1="75" x2="817" y1="966" y2="966" stroke="#CCC"/>
 <rect x="75" y="968" width="742" height="118" fill="#F6F7F8"/>
-<rect x="175" y="973" width="10" height="10" fill="#2F8FE3"/>
+<rect x="175" y="973" width="10" height="10" fill="#3D9FE8"/>
 <text x="75" y="983" font-size="12.5" font-weight="700" fill="#222">S1–S4</text>
 <text x="191" y="983" font-size="12.5" font-weight="700" fill="#222">#45_2</text>
 <text x="260" y="983" font-size="12" fill="#333">LTE (4G) Modem (E)</text>
@@ -234,7 +240,7 @@ LN2: S11.B → PL_IO_NUM_35
 <text x="470" y="1059" font-size="11.5" fill="#333" font-family="Menlo,Consolas,monospace">RESET→1</text>
 <text x="470" y="1078" font-size="11.5" fill="#333" font-family="Menlo,Consolas,monospace">STATUS→17_INT1</text>
 <text x="627" y="983" font-size="12" fill="#333">ser.num 0 · 500 мА</text>
-<rect x="175" y="1093" width="10" height="10" fill="#8CC63F"/>
+<rect x="175" y="1093" width="10" height="10" fill="#9CCB55"/>
 <text x="75" y="1103" font-size="12.5" font-weight="700" fill="#222">S5</text>
 <text x="191" y="1103" font-size="12.5" font-weight="700" fill="#222">#54</text>
 <text x="260" y="1103" font-size="12" fill="#333">Four dry contact inputs</text>
@@ -243,41 +249,42 @@ LN2: S11.B → PL_IO_NUM_35
 <text x="470" y="1141" font-size="11.5" fill="#333" font-family="Menlo,Consolas,monospace">-IN4→18_INT2</text>
 <text x="627" y="1103" font-size="12" fill="#333">40 мА</text>
 <rect x="75" y="1151" width="742" height="23" fill="#F6F7F8"/>
-<rect x="175" y="1156" width="10" height="10" fill="#F2C230"/>
+<rect x="175" y="1156" width="10" height="10" fill="#DCD6CC"/>
 <text x="75" y="1166" font-size="12.5" font-weight="700" fill="#222">S9</text>
-<text x="191" y="1166" font-size="12.5" font-weight="700" fill="#222">#10</text>
-<text x="260" y="1166" font-size="12" fill="#333">Medium-power 5V supply, 12V in…</text>
-<text x="470" y="1166" font-size="11.5" fill="#333" font-family="Menlo,Consolas,monospace">SDWN→32</text>
-<text x="627" y="1166" font-size="12" fill="#333">даёт +5V 1100 мА</text>
-<rect x="175" y="1181" width="10" height="10" fill="#C3C6C8"/>
+<text x="191" y="1166" font-size="12.5" font-weight="700" fill="#222">#00_3</text>
+<text x="260" y="1166" font-size="12" fill="#333">Two direct I/O lines, +5V powe…</text>
+<text x="470" y="1166" font-size="11.5" fill="#333" font-family="Menlo,Consolas,monospace">LN1→32 · LN2→33</text>
+<text x="627" y="1166" font-size="12" fill="#333">20 мА</text>
+<rect x="175" y="1181" width="10" height="10" fill="#F2C437"/>
 <text x="75" y="1191" font-size="12.5" font-weight="700" fill="#222">S11</text>
-<text x="191" y="1191" font-size="12.5" font-weight="700" fill="#222">#00_3</text>
-<text x="260" y="1191" font-size="12" fill="#333">Two direct I/O lines, +5V powe…</text>
-<text x="470" y="1191" font-size="11.5" fill="#333" font-family="Menlo,Consolas,monospace">LN1→34 · LN2→35</text>
-<text x="627" y="1191" font-size="12" fill="#333">20 мА</text>
-<text x="75" y="1239" font-size="18" font-weight="800" fill="#1B8A5A">Питание +5 В: потребление 752 мА из 1100 мА — загрузка 68%</text>
-<rect x="75" y="1251" width="742" height="34" fill="#F1F3F4"/>
-<rect x="75" y="1251" width="742.0" height="34" fill="#E3F5EC" stroke="#1B8A5A" stroke-width="1.5"/>
-<rect x="75.0" y="1255" width="93.4" height="26" fill="#5B6770"><title>плата TPP2 Gen2: 140 мА</title></rect>
-<text x="80.0" y="1272" fill="#fff" font-size="11" font-weight="600">плата TPP2 Gen</text>
-<rect x="169.4" y="1255" width="32.7" height="26" fill="#2F8FE3"><title>зуммер: 50 мА</title></rect>
-<rect x="203.2" y="1255" width="336.3" height="26" fill="#8CC63F"><title>#45_2 S1: 500 мА</title></rect>
-<text x="208.2" y="1272" fill="#fff" font-size="11" font-weight="600">#45_2 S1</text>
-<rect x="540.4" y="1255" width="26.0" height="26" fill="#E2463F"><title>#54 S5: 40 мА</title></rect>
-<rect x="567.4" y="1255" width="12.5" height="26" fill="#F2C230"><title>#00_3 S11: 20 мА</title></rect>
-<rect x="580.9" y="1255" width="0.5" height="26" fill="#9B59B6"><title>#29 S12: 2 мА</title></rect>
-<rect x="75.0" y="1297" width="12" height="12" fill="#5B6770"/>
-<text x="93.0" y="1307" font-size="12.5" fill="#333">плата TPP2 Gen2 — 140 мА</text>
-<rect x="446.0" y="1297" width="12" height="12" fill="#2F8FE3"/>
-<text x="464.0" y="1307" font-size="12.5" fill="#333">зуммер — 50 мА</text>
-<rect x="75.0" y="1317" width="12" height="12" fill="#8CC63F"/>
-<text x="93.0" y="1327" font-size="12.5" fill="#333">#45_2 S1 — 500 мА</text>
-<rect x="446.0" y="1317" width="12" height="12" fill="#E2463F"/>
-<text x="464.0" y="1327" font-size="12.5" fill="#333">#54 S5 — 40 мА</text>
-<rect x="75.0" y="1337" width="12" height="12" fill="#F2C230"/>
-<text x="93.0" y="1347" font-size="12.5" fill="#333">#00_3 S11 — 20 мА</text>
-<rect x="446.0" y="1337" width="12" height="12" fill="#9B59B6"/>
-<text x="464.0" y="1347" font-size="12.5" fill="#333">#29 S12 — 2 мА</text>
-<text x="75" y="1373" font-size="13" fill="#333"><tspan font-weight="700">Источники:</tspan> #10 S9 (12 В) — 1100 мА</text>
-<text x="75" y="1427" font-size="14" font-weight="700" fill="#1B8A5A">Ошибок и предупреждений нет</text>
+<text x="191" y="1191" font-size="12.5" font-weight="700" fill="#222">#33</text>
+<text x="260" y="1191" font-size="12" fill="#333">Wide input range power supply</text>
+<text x="470" y="1191" font-size="11.5" fill="#333" font-family="Menlo,Consolas,monospace">5V→34 · -SDWN→35</text>
+<text x="470" y="1210" font-size="11.5" fill="#333" font-family="Menlo,Consolas,monospace">-PF→5</text>
+<text x="627" y="1191" font-size="12" fill="#333">даёт +5V 1500 мА</text>
+<text x="75" y="1258" font-size="18" font-weight="800" fill="#1B8A5A">Питание +5 В: потребление 752 мА из 1500 мА - загрузка 50%</text>
+<rect x="75" y="1270" width="742" height="34" fill="#F1F3F4"/>
+<rect x="75" y="1270" width="742.0" height="34" fill="#E3F5EC" stroke="#1B8A5A" stroke-width="1.5"/>
+<rect x="75.0" y="1274" width="68.3" height="26" fill="#8A9095"><title>плата TPP2 Gen2: 140 мА</title></rect>
+<text x="80.0" y="1291" fill="#fff" font-size="11" font-weight="600">плата TPP2</text>
+<rect x="144.3" y="1274" width="23.7" height="26" fill="#8A9095"><title>зуммер: 50 мА</title></rect>
+<rect x="169.0" y="1274" width="246.3" height="26" fill="#3D9FE8"><title>#45_2 S1: 500 мА</title></rect>
+<text x="174.0" y="1291" fill="#fff" font-size="11" font-weight="600">#45_2 S1</text>
+<rect x="416.3" y="1274" width="18.8" height="26" fill="#9CCB55"><title>#54 S5: 40 мА</title></rect>
+<rect x="436.1" y="1274" width="8.9" height="26" fill="#DCD6CC"><title>#00_3 S9: 20 мА</title></rect>
+<rect x="446.0" y="1274" width="0.5" height="26" fill="#9CCB55"><title>#29 S10: 2 мА</title></rect>
+<rect x="75.0" y="1316" width="12" height="12" fill="#8A9095"/>
+<text x="93.0" y="1326" font-size="12.5" fill="#333">плата TPP2 Gen2 - 140 мА</text>
+<rect x="446.0" y="1316" width="12" height="12" fill="#8A9095"/>
+<text x="464.0" y="1326" font-size="12.5" fill="#333">зуммер - 50 мА</text>
+<rect x="75.0" y="1336" width="12" height="12" fill="#3D9FE8"/>
+<text x="93.0" y="1346" font-size="12.5" fill="#333">#45_2 S1 - 500 мА</text>
+<rect x="446.0" y="1336" width="12" height="12" fill="#9CCB55"/>
+<text x="464.0" y="1346" font-size="12.5" fill="#333">#54 S5 - 40 мА</text>
+<rect x="75.0" y="1356" width="12" height="12" fill="#DCD6CC"/>
+<text x="93.0" y="1366" font-size="12.5" fill="#333">#00_3 S9 - 20 мА</text>
+<rect x="446.0" y="1356" width="12" height="12" fill="#9CCB55"/>
+<text x="464.0" y="1366" font-size="12.5" fill="#333">#29 S10 - 2 мА</text>
+<text x="75" y="1392" font-size="13" fill="#333"><tspan font-weight="700">Источники:</tspan> #33 S11 (12 В) - 1500 мА</text>
+<text x="75" y="1446" font-size="14" font-weight="700" fill="#1B8A5A">Ошибок и предупреждений нет</text>
 </svg>
