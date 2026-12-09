@@ -87,6 +87,7 @@ Every project builds with the TIDE compiler with no errors, and AppBlocks varian
 
 ## Versions
 
+- **1.9.6** (2026-12-09): recipe 11 (1.0.1) - one Tibbit #20 in S10+S12 instead of two #21 (#21 has no ground terminal for the #54 inputs), layout checked with tps_check.py from the Tibbo skills 2.6.1 (no errors or warnings, about 1,130 mA of 2,500 mA on +5 V), board.png and board.svg added, bom.csv and stand README updated; recipe 12 (1.0.1) - where to take ground for the buttons when the inputs are on #21 terminals. Same files as in the archives on tibbo.ru. Firmware unchanged.
 - **1.9.5** (2026-11-28): bom.csv of the 14 recipes with the TPB2 enclosure (01-05, 07-10, 12-14, 16, 22) lists the DMK1000 DIN-rail mounting kit as a separate line; TPB2-KIT is now just "Корпус". Same files as in the archives on tibbo.ru. Firmware unchanged.
 - **1.9.4** (2026-11-28): recipe READMEs synced with the archives on tibbo.ru (hardware test notes; recipe 07 power layout 1.2.1), English README for recipe 01, English intro on devices without a custom PCB.
 - **1.9.3** (2026-11-16): recipe 03 - a note on meter verification (the meters are the measuring instruments, the controller only reads them). Firmware unchanged.
