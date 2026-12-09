@@ -143,8 +143,9 @@ Suggested layout, reliable and without overpaying. The board's built-in 8-60 V s
 | S3 + S4 | #00-3 + #30 | temperature / humidity |
 | S5 + S6 | #00-3 + #28 | light |
 | S7 + S8 | #00-3 + #36 | accelerometer |
-| S9 + S10 | #03-1 + #21 | relays: 12 V lamp and fan |
-| S11 + S12 | #54 + #21 | button, door reed switch, e-stop |
+| S9 | #03-1 | relays: 12 V lamp and fan |
+| S11 | #54 | button, door reed switch, e-stop |
+| S10 + S12 | #20 | terminals: 1-4 relays #03-1, 5 ground, 6-9 inputs #54 |
 | *expansion* S13 + S14 | #05 + #21 | RS-485 Modbus meter |
 
 ```bash
