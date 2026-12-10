@@ -1,0 +1,4671 @@
+{
+ "name": "Turnstile-1-passage-TPP2G3-HTTPS",
+ "device": "TPP2W(G3)",
+ "description": "Example from tibbo.ru (Scancode): turnstile controller with local card list and HTTPS polling of a cloud server. One passage on TPP2(G3) (RSA-2048 or ECDSA TLS): 2 Wiegand readers (#08), 2 control relays (#03-1), pass sensors and fire alarm on #54. The controller only sends requests: POST form dev, ack, eid, ts, dir, card to the URL from settings; the JSON answer {\"ack\":\"<eid>\",\"id\":\"<command id>\",\"cmd\":\"add|del|clear|none\",\"card\":\"<hex code>\"} confirms the event and carries the next card command. Cards: table \"cards\" (hex code as read by #08). Events wait in table \"events\" while the link is down.",
+ "shortDescription": "",
+ "version": "0.1.19",
+ "runtime": "tios",
+ "features": [
+  {
+   "id": "boardsetting",
+   "settings": {
+    "ID": "lclnkmknnvlaamkgrsl",
+    "POE": "0",
+    "5VDIRECT": "0",
+    "WIFIANTENNA": "0",
+    "GPRSANTENNA": "0",
+    "TPB": "true",
+    "VPK": "0",
+    "DIN": "0",
+    "POWERADAPTER": "0",
+    "ASM": "",
+    "NOTES": ""
+   }
+  },
+  {
+   "id": "net",
+   "settings": {
+    "ID": "lclnkmknooot5jx0py",
+    "ENABLED": "1",
+    "DHCP": "1",
+    "IP": "192.168.1.101",
+    "NM": "255.255.255.0",
+    "GI": "192.168.1.1"
+   }
+  },
+  {
+   "id": "general",
+   "settings": {
+    "ID": "lclnkmknbjjih47stcs",
+    "LEDPAT": "1",
+    "DEVICE_NAME": "turnstile",
+    "FIRMWAREVERSION": "0.1.0",
+    "INTERFACE_SWITCHING": "1",
+    "TIMEZONE": "17",
+    "LOGGING": "sys.debugprint",
+    "BEEPFREQUENCY": "2700",
+    "LATITUDE": "0",
+    "LONGITUDE": "0",
+    "TIME_FORMAT": "hh:mm:ss tt"
+   }
+  },
+  {
+   "id": "datetime",
+   "settings": {
+    "ID": "lclnkmkn0spod4vs8e9o"
+   }
+  },
+  {
+   "id": "time",
+   "settings": {
+    "ID": "lclnkmknnbsfc0fdz3d"
+   }
+  },
+  {
+   "id": "global_vars",
+   "settings": {
+    "ID": "lclnkmkp0bswz9rpqf4j",
+    "INTERVAL": "1",
+    "DEBUG_PRINT": "0",
+    "VARS": [
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurm2e1rl0riy",
+       "VARNAME": "rd_card1",
+       "DATATYPE": "string",
+       "NAME": "",
+       "FEATURE": "",
+       "FEATURE_SETTING": "",
+       "MINIMUM": "",
+       "MAXIMUM": "",
+       "DEFAULT": ""
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurm3rlj6i00d",
+       "VARNAME": "rd_card2",
+       "DATATYPE": "string",
+       "NAME": "",
+       "FEATURE": "",
+       "FEATURE_SETTING": "",
+       "MINIMUM": "",
+       "MAXIMUM": "",
+       "DEFAULT": ""
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurm4xckuezg5",
+       "VARNAME": "last_card1",
+       "DATATYPE": "string",
+       "NAME": "",
+       "FEATURE": "",
+       "FEATURE_SETTING": "",
+       "MINIMUM": "",
+       "MAXIMUM": "",
+       "DEFAULT": ""
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurm5fg7mldcq",
+       "VARNAME": "last_card2",
+       "DATATYPE": "string",
+       "NAME": "",
+       "FEATURE": "",
+       "FEATURE_SETTING": "",
+       "MINIMUM": "",
+       "MAXIMUM": "",
+       "DEFAULT": ""
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurm62bx6jbdh",
+       "VARNAME": "sync_body",
+       "DATATYPE": "string",
+       "NAME": "",
+       "FEATURE": "",
+       "FEATURE_SETTING": "",
+       "MINIMUM": "",
+       "MAXIMUM": "",
+       "DEFAULT": ""
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurm7vwaym7u5",
+       "VARNAME": "resp",
+       "DATATYPE": "string",
+       "NAME": "",
+       "FEATURE": "",
+       "FEATURE_SETTING": "",
+       "MINIMUM": "",
+       "MAXIMUM": "",
+       "DEFAULT": ""
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurm8xqsq432p",
+       "VARNAME": "r_ack",
+       "DATATYPE": "string",
+       "NAME": "",
+       "FEATURE": "",
+       "FEATURE_SETTING": "",
+       "MINIMUM": "",
+       "MAXIMUM": "",
+       "DEFAULT": ""
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurm9vsomr42u",
+       "VARNAME": "r_id",
+       "DATATYPE": "string",
+       "NAME": "",
+       "FEATURE": "",
+       "FEATURE_SETTING": "",
+       "MINIMUM": "",
+       "MAXIMUM": "",
+       "DEFAULT": ""
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurmazcjvpi49",
+       "VARNAME": "r_cmd",
+       "DATATYPE": "string",
+       "NAME": "",
+       "FEATURE": "",
+       "FEATURE_SETTING": "",
+       "MINIMUM": "",
+       "MAXIMUM": "",
+       "DEFAULT": ""
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurmbhqsuh4xw",
+       "VARNAME": "r_card",
+       "DATATYPE": "string",
+       "NAME": "",
+       "FEATURE": "",
+       "FEATURE_SETTING": "",
+       "MINIMUM": "",
+       "MAXIMUM": "",
+       "DEFAULT": ""
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurmciv22magu",
+       "VARNAME": "cmd_ack",
+       "DATATYPE": "string",
+       "NAME": "",
+       "FEATURE": "",
+       "FEATURE_SETTING": "",
+       "MINIMUM": "",
+       "MAXIMUM": "",
+       "DEFAULT": "0"
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurmevjevbh4w",
+       "VARNAME": "sync_busy",
+       "DATATYPE": "byte",
+       "NAME": "",
+       "FEATURE": "",
+       "FEATURE_SETTING": "",
+       "MINIMUM": 0,
+       "MAXIMUM": 1,
+       "DEFAULT": "0"
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurmfr46ljn69",
+       "VARNAME": "ev_seq",
+       "DATATYPE": "dword",
+       "NAME": "",
+       "FEATURE": "",
+       "FEATURE_SETTING": "",
+       "MINIMUM": "",
+       "MAXIMUM": "",
+       "DEFAULT": "0"
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurmgtaz8au5i",
+       "VARNAME": "ev_ts",
+       "DATATYPE": "string",
+       "NAME": "",
+       "FEATURE": "",
+       "FEATURE_SETTING": "",
+       "MINIMUM": "",
+       "MAXIMUM": "",
+       "DEFAULT": ""
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurmhrac0q1sy",
+       "VARNAME": "more",
+       "DATATYPE": "byte",
+       "NAME": "",
+       "FEATURE": "",
+       "FEATURE_SETTING": "",
+       "MINIMUM": 0,
+       "MAXIMUM": 1,
+       "DEFAULT": "0"
+      }
+     }
+    ],
+    "AUTOVARS": [
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "lh8ogddwvyganv6up1o",
+       "VARNAME": "NETCP",
+       "DATATYPE": "float",
+       "NAME": "",
+       "FEATURE": "lh8ogbjzxk26yx0qqo",
+       "FEATURE_SETTING": "SETTINGID",
+       "MINIMUM": 0,
+       "MAXIMUM": 1,
+       "DEFAULT": "0"
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "lh8ogddwmutn9tyj89e",
+       "VARNAME": "NETIP",
+       "DATATYPE": "string",
+       "NAME": "",
+       "FEATURE": "lh8ogc79cbk55ogv44i",
+       "FEATURE_SETTING": "SETTINGID",
+       "MINIMUM": "0",
+       "MAXIMUM": 16,
+       "DEFAULT": ""
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mwewq47tfdlmfv3",
+       "VARNAME": "WBPWD",
+       "DATATYPE": "string",
+       "NAME": "Web Admin Password",
+       "FEATURE": "mwewq47m1fklm07",
+       "FEATURE_SETTING": "SETTINGID",
+       "MINIMUM": "0",
+       "MAXIMUM": 32,
+       "DEFAULT": "tibbo1234",
+       "POLL_INTERVAL": ""
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurlm7ho5eoye",
+       "VARNAME": "p1_in_open",
+       "DATATYPE": "boolean",
+       "NAME": "Tibbit 03_1",
+       "FEATURE": "mxheurli49mz8iei",
+       "FEATURE_SETTING": "L1NAME",
+       "MINIMUM": 0,
+       "MAXIMUM": 1,
+       "DEFAULT": "1"
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurlnpc5lzobq",
+       "VARNAME": "p1_out_open",
+       "DATATYPE": "boolean",
+       "NAME": "Tibbit 03_1",
+       "FEATURE": "mxheurli49mz8iei",
+       "FEATURE_SETTING": "L2NAME",
+       "MINIMUM": 0,
+       "MAXIMUM": 1,
+       "DEFAULT": "1"
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurlo0xs9ud4s",
+       "VARNAME": "p1_in_pass",
+       "DATATYPE": "boolean",
+       "NAME": "Tibbit 54",
+       "FEATURE": "mxheurljm17qyrv2",
+       "FEATURE_SETTING": "L1NAME",
+       "MINIMUM": 0,
+       "MAXIMUM": 1,
+       "DEFAULT": "1"
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurlpqo2irx3z",
+       "VARNAME": "p1_out_pass",
+       "DATATYPE": "boolean",
+       "NAME": "Tibbit 54",
+       "FEATURE": "mxheurljm17qyrv2",
+       "FEATURE_SETTING": "L2NAME",
+       "MINIMUM": 0,
+       "MAXIMUM": 1,
+       "DEFAULT": "1"
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurlqpl4r7nni",
+       "VARNAME": "fire_alarm",
+       "DATATYPE": "boolean",
+       "NAME": "Tibbit 54",
+       "FEATURE": "mxheurljm17qyrv2",
+       "FEATURE_SETTING": "L3NAME",
+       "MINIMUM": 0,
+       "MAXIMUM": 1,
+       "DEFAULT": "1"
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurlr7ujzlb8n",
+       "VARNAME": "spare1b",
+       "DATATYPE": "boolean",
+       "NAME": "Tibbit 54",
+       "FEATURE": "mxheurljm17qyrv2",
+       "FEATURE_SETTING": "L4NAME",
+       "MINIMUM": 0,
+       "MAXIMUM": 1,
+       "DEFAULT": "1"
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurlt6zm6e7u7",
+       "VARNAME": "srv_url",
+       "DATATYPE": "string",
+       "NAME": "Server URL",
+       "FEATURE": "mxheurlsea9pvnl5",
+       "FEATURE_SETTING": "SETTINGID",
+       "MINIMUM": "0",
+       "MAXIMUM": 120,
+       "DEFAULT": "https://example.com/api/turnstile/sync"
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurlv3vyqnq3d",
+       "VARNAME": "dev_id",
+       "DATATYPE": "string",
+       "NAME": "Turnstile ID",
+       "FEATURE": "mxheurludzp0fhtj",
+       "FEATURE_SETTING": "SETTINGID",
+       "MINIMUM": "0",
+       "MAXIMUM": 16,
+       "DEFAULT": "T01"
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurlxrvs4h2hy",
+       "VARNAME": "poll_s",
+       "DATATYPE": "float",
+       "NAME": "Poll period, s",
+       "FEATURE": "mxheurlwlz3i7d5c",
+       "FEATURE_SETTING": "SETTINGID",
+       "MINIMUM": "1",
+       "MAXIMUM": "3600",
+       "DEFAULT": "3"
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurlzp99ki7hl",
+       "VARNAME": "open_s",
+       "DATATYPE": "float",
+       "NAME": "Open time if nobody passes, s",
+       "FEATURE": "mxheurlyhpfd7qwc",
+       "FEATURE_SETTING": "SETTINGID",
+       "MINIMUM": "1",
+       "MAXIMUM": "60",
+       "DEFAULT": "5"
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurm1avdzxxn3",
+       "VARNAME": "boot_no",
+       "DATATYPE": "float",
+       "NAME": "Boot counter",
+       "FEATURE": "mxheurm0pd94ftfy",
+       "FEATURE_SETTING": "SETTINGID",
+       "MINIMUM": "0",
+       "MAXIMUM": "40000",
+       "DEFAULT": "0"
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurmjqjnizrqd",
+       "VARNAME": "open_tmr1",
+       "DATATYPE": "dword",
+       "NAME": "Timer",
+       "FEATURE": "mxheurmi4rgr7kz0",
+       "FEATURE_SETTING": "TIMER_NAME",
+       "MINIMUM": "",
+       "MAXIMUM": "",
+       "DEFAULT": "0"
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurmlbtn2za5z",
+       "VARNAME": "open_tmr2",
+       "DATATYPE": "dword",
+       "NAME": "Timer",
+       "FEATURE": "mxheurmkgw666vse",
+       "FEATURE_SETTING": "TIMER_NAME",
+       "MINIMUM": "",
+       "MAXIMUM": "",
+       "DEFAULT": "0"
+      }
+     },
+     {
+      "id": "variable",
+      "settings": {
+       "ID": "mxheurmngi0aphdo",
+       "VARNAME": "sync_tmr",
+       "DATATYPE": "dword",
+       "NAME": "Timer",
+       "FEATURE": "mxheurmmsjoz4eqf",
+       "FEATURE_SETTING": "TIMER_NAME",
+       "MINIMUM": "",
+       "MAXIMUM": "",
+       "DEFAULT": "0"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "tbl",
+   "settings": {
+    "ID": "lclnkmkpqohxeo6osx",
+    "ENABLED": "1",
+    "TBL_DEBUG_PRINT": "1",
+    "WEBENABLED": "1",
+    "TABLES": [
+     {
+      "id": "tbl_table",
+      "settings": {
+       "ID": "mxheurmpeklc8efg",
+       "NAME": "cards",
+       "COMMENT": "",
+       "MAXRECORDS": 10000,
+       "STRUCT": "T",
+       "KEYFIELDS": "1",
+       "FIELDS": [
+        {
+         "id": "tbl_field",
+         "settings": {
+          "ID": "mxheurmqpj1jipuw",
+          "NAME": "card",
+          "DISPLAY_NAME": "Card",
+          "FIELDTYPE": "S",
+          "P1": "0",
+          "P2": "16",
+          "DEFAULT": ""
+         }
+        }
+       ]
+      }
+     },
+     {
+      "id": "tbl_table",
+      "settings": {
+       "ID": "mxheurmrq4dvc13q",
+       "NAME": "events",
+       "COMMENT": "",
+       "MAXRECORDS": 6000,
+       "STRUCT": "T",
+       "KEYFIELDS": "1",
+       "FIELDS": [
+        {
+         "id": "tbl_field",
+         "settings": {
+          "ID": "mxheurmsolkj3ahn",
+          "NAME": "eid",
+          "DISPLAY_NAME": "Event ID",
+          "FIELDTYPE": "S",
+          "P1": "0",
+          "P2": "12",
+          "DEFAULT": ""
+         }
+        },
+        {
+         "id": "tbl_field",
+         "settings": {
+          "ID": "mxheurmtgh1lwv0d",
+          "NAME": "ts",
+          "DISPLAY_NAME": "Time",
+          "FIELDTYPE": "S",
+          "P1": "0",
+          "P2": "20",
+          "DEFAULT": ""
+         }
+        },
+        {
+         "id": "tbl_field",
+         "settings": {
+          "ID": "mxheurmu6ohc09c8",
+          "NAME": "dir",
+          "DISPLAY_NAME": "Direction",
+          "FIELDTYPE": "F",
+          "P1": "0",
+          "P2": "8",
+          "DEFAULT": ""
+         }
+        },
+        {
+         "id": "tbl_field",
+         "settings": {
+          "ID": "mxheurmvwyi3ab0q",
+          "NAME": "card",
+          "DISPLAY_NAME": "Card",
+          "FIELDTYPE": "S",
+          "P1": "0",
+          "P2": "16",
+          "DEFAULT": ""
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "log",
+   "settings": {
+    "ID": "lclnkmkp0taxz9yyhu",
+    "ENABLED": "0"
+   }
+  },
+  {
+   "id": "lcd",
+   "settings": {
+    "ID": "lclnl3afiprymaagyd",
+    "GENERAL": "",
+    "IMAGES_GROUP": "",
+    "SETTINGS": "",
+    "ENABLED": "0",
+    "BACKCOLOR": "#000000",
+    "FORECOLOR": "#ffffff",
+    "LOGFONT": "LCD_SMALL_FONT",
+    "WIDGETS": [],
+    "SCREENS": [
+     {
+      "id": "display_screen",
+      "settings": {
+       "ID": "m8floy7bkjb8dlwhma",
+       "NAME": "default",
+       "BACKCOLOR": "#000000",
+       "WIDGETS": [
+        {
+         "id": "lcd_text_widget",
+         "settings": {
+          "ID": "manj890gxe4yp5avwam",
+          "X": 3,
+          "Y": 192,
+          "W": 100,
+          "H": 45,
+          "VISIBLE": "1",
+          "NAME": "text_widget1",
+          "TEXT": "EXIT BUTTON",
+          "COLOR": "#ffffff",
+          "BACKGROUND_COLOR": "#000000",
+          "ALIGNMENT": "PL_LCD_TEXT_ALIGNMENT_MIDDLE_LEFT",
+          "FONT": "LCD_STD_FONT"
+         }
+        },
+        {
+         "id": "lcd_text_widget",
+         "settings": {
+          "ID": "manjga1we5m63v1gmm",
+          "X": 232,
+          "Y": 197,
+          "W": 86,
+          "H": 42,
+          "VISIBLE": "1",
+          "NAME": "text_widget2",
+          "TEXT": "DOOR SENSOR",
+          "COLOR": "#ffffff",
+          "BACKGROUND_COLOR": "#000000",
+          "ALIGNMENT": "PL_LCD_TEXT_ALIGNMENT_MIDDLE_RIGHT",
+          "FONT": "LCD_STD_FONT"
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "IMAGES": [],
+    "LCD_SCREEN_WIDGET_COLUMNS": 320,
+    "LCD_SCREEN_WIDGET_ROWS": 240,
+    "GROUPS": [
+     {
+      "id": "luis_group",
+      "settings": {
+       "ID": "m8floy7dqkaq4f9nl7i",
+       "GROUPID": "group3",
+       "NAME": "General",
+       "SETTINGS": []
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "timers",
+   "settings": {
+    "ID": "lclnnu42rgihd7wo9u",
+    "DEBUG_PRINT": "0",
+    "TIMERS": [
+     {
+      "id": "timer",
+      "settings": {
+       "ID": "mxheurmi4rgr7kz0",
+       "TIMER_NAME": "open_tmr1",
+       "DESCRIPTION": "Close the direction if nobody passed"
+      }
+     },
+     {
+      "id": "timer",
+      "settings": {
+       "ID": "mxheurmkgw666vse",
+       "TIMER_NAME": "open_tmr2",
+       "DESCRIPTION": "Close the direction if nobody passed"
+      }
+     },
+     {
+      "id": "timer",
+      "settings": {
+       "ID": "mxheurmmsjoz4eqf",
+       "TIMER_NAME": "sync_tmr",
+       "DESCRIPTION": "Poll the server"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "stg",
+   "settings": {
+    "ID": "lclnnu42f280fqjwb4",
+    "ENABLED": "1",
+    "STG_DEBUG_PRINT": "0",
+    "STORAGE": "EEPROM",
+    "STG_TIMESTAMP": "0",
+    "REDUNDANCY": "0",
+    "STG_MAX_NUM_SETTINGS": "0",
+    "STG_RAM_ARRAY_SIZE": "0",
+    "STG_MAX_SETTING_NAME_LEN": "0",
+    "STG_MAX_SETTING_VALUE_LEN": "0",
+    "SETTINGS": [
+     {
+      "id": "stg_setting",
+      "settings": {
+       "ID": "lh8ogbjzxk26yx0qqo",
+       "GENERAL": "",
+       "ADVANCED": "",
+       "SETTINGID": "NETCP",
+       "NAME": "Ethernet DHCP",
+       "STORAGE": "E",
+       "SETTINGTYPE": "float",
+       "DATATYPE": "F",
+       "MIN": 0,
+       "MAX": 1,
+       "INITIALIZE": "A",
+       "DEFAULT": "1"
+      }
+     },
+     {
+      "id": "stg_setting",
+      "settings": {
+       "ID": "lh8ogc79cbk55ogv44i",
+       "GENERAL": "",
+       "ADVANCED": "",
+       "SETTINGID": "NETIP",
+       "NAME": "Ethernet IP",
+       "STORAGE": "E",
+       "SETTINGTYPE": "string",
+       "DATATYPE": "S",
+       "MIN": "0",
+       "MAX": 16,
+       "INITIALIZE": "A",
+       "DEFAULT": "192.168.1.101"
+      }
+     },
+     {
+      "id": "stg_setting",
+      "settings": {
+       "ID": "mwewq47m1fklm07",
+       "GENERAL": "",
+       "ADVANCED": "",
+       "SETTINGID": "WBPWD",
+       "NAME": "Web Admin Password",
+       "STORAGE": "E",
+       "SETTINGTYPE": "string",
+       "DATATYPE": "S",
+       "MIN": "",
+       "MAX": 32,
+       "INITIALIZE": "A",
+       "DEFAULT": "tibbo1234"
+      }
+     },
+     {
+      "id": "stg_setting",
+      "settings": {
+       "ID": "mxheurlsea9pvnl5",
+       "GENERAL": "",
+       "ADVANCED": "",
+       "SETTINGID": "srv_url",
+       "NAME": "Server URL",
+       "STORAGE": "E",
+       "SETTINGTYPE": "string",
+       "DATATYPE": "S",
+       "MIN": "0",
+       "MAX": 120,
+       "INITIALIZE": "A",
+       "DEFAULT": "https://example.com/api/turnstile/sync"
+      }
+     },
+     {
+      "id": "stg_setting",
+      "settings": {
+       "ID": "mxheurludzp0fhtj",
+       "GENERAL": "",
+       "ADVANCED": "",
+       "SETTINGID": "dev_id",
+       "NAME": "Turnstile ID",
+       "STORAGE": "E",
+       "SETTINGTYPE": "string",
+       "DATATYPE": "S",
+       "MIN": "0",
+       "MAX": 16,
+       "INITIALIZE": "A",
+       "DEFAULT": "T01"
+      }
+     },
+     {
+      "id": "stg_setting",
+      "settings": {
+       "ID": "mxheurlwlz3i7d5c",
+       "GENERAL": "",
+       "ADVANCED": "",
+       "SETTINGID": "poll_s",
+       "NAME": "Poll period, s",
+       "STORAGE": "E",
+       "SETTINGTYPE": "float",
+       "DATATYPE": "F",
+       "MIN": "1",
+       "MAX": "3600",
+       "INITIALIZE": "A",
+       "DEFAULT": "3"
+      }
+     },
+     {
+      "id": "stg_setting",
+      "settings": {
+       "ID": "mxheurlyhpfd7qwc",
+       "GENERAL": "",
+       "ADVANCED": "",
+       "SETTINGID": "open_s",
+       "NAME": "Open time if nobody passes, s",
+       "STORAGE": "E",
+       "SETTINGTYPE": "float",
+       "DATATYPE": "F",
+       "MIN": "1",
+       "MAX": "60",
+       "INITIALIZE": "A",
+       "DEFAULT": "5"
+      }
+     },
+     {
+      "id": "stg_setting",
+      "settings": {
+       "ID": "mxheurm0pd94ftfy",
+       "GENERAL": "",
+       "ADVANCED": "",
+       "SETTINGID": "boot_no",
+       "NAME": "Boot counter",
+       "STORAGE": "E",
+       "SETTINGTYPE": "float",
+       "DATATYPE": "F",
+       "MIN": "0",
+       "MAX": "40000",
+       "INITIALIZE": "A",
+       "DEFAULT": "0"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cron",
+   "settings": {
+    "ID": "lclnnu438qp7iuvn41g",
+    "SCHEDULES": []
+   }
+  },
+  {
+   "id": "commands",
+   "settings": {
+    "ID": "lclnnu43tvdp8bfq3vi",
+    "COMMANDS": [
+     {
+      "id": "command",
+      "settings": {
+       "ID": "mxheurmo5xmwqprq",
+       "NAME": "SYNC",
+       "DESCRIPTION": "One request to the server: send the oldest event, get a command"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "wifi",
+   "settings": {
+    "ID": "lclnnu43dzisvfdw4xr",
+    "ENABLED": "0",
+    "MODE": "station",
+    "DHCP": "1",
+    "IP": "1.0.0.1",
+    "NETMASK": "255.255.255.0",
+    "GATEWAY": "1.0.0.1",
+    "WAP": "",
+    "WSEC": "WLN_SECURITY_MODE_DISABLED",
+    "WPW": "",
+    "CHANNEL": "6",
+    "AUTOSTART": "1",
+    "CLK": "14",
+    "CS": "15",
+    "DI": "12",
+    "DO": "13",
+    "RST": "11",
+    "BUF": "5"
+   }
+  },
+  {
+   "id": "cell",
+   "settings": {
+    "ID": "lclnnu442b284cnnalv",
+    "ENABLED": "0",
+    "CELL_MODE": "CELL__PPP_MODE_ISENABLED",
+    "CELL_APN": "internet.iot",
+    "CELL_UN": "myusername@realm",
+    "CELL_PW": "",
+    "CELL_PIN": "?",
+    "CELL_BAND_TYPE": "1",
+    "CELL__DEBUG_PRINT": "1"
+   }
+  },
+  {
+   "id": "bt",
+   "settings": {
+    "ID": "lclnnu44xjqe3mpthf",
+    "ENABLED": "0",
+    "DEVICENAME": "MyBTDevice",
+    "EMULATION": "PL_WLN_BT_EMULATION_MODE_MICROCHIP",
+    "TXBUF": "1",
+    "RXBUF": "1"
+   }
+  },
+  {
+   "id": "httpserver",
+   "settings": {
+    "ID": "lclnnu45ytcd1za5zza",
+    "ENABLED": "1",
+    "PORT": "80",
+    "SOCKETS": "4",
+    "TXBUF": "10",
+    "RXBUF": "10",
+    "VARBUF": "1",
+    "ENDPOINTS": [],
+    "DEBUG_PRINT": "0"
+   }
+  },
+  {
+   "id": "modbus_master",
+   "settings": {
+    "ID": "lclnnu45g3rnci7abo4",
+    "DEBUG_PRINT": "0",
+    "TIMEOUT": "500",
+    "MODBUSDEVICES": []
+   }
+  },
+  {
+   "id": "modbus_slave",
+   "settings": {
+    "ID": "lclnnu46i0onektintk",
+    "DEBUG_PRINT": "0",
+    "SLAVEPROTOCOL": "modbus_TCP",
+    "DEVICEID": "1",
+    "SLAVE_SERIAL_PORT": "0",
+    "SLAVE_TCP_PORT": "502",
+    "MODBUSTABLEITEMS": []
+   }
+  },
+  {
+   "id": "mqtt",
+   "settings": {
+    "ID": "lclnnu46g30s2mtgt4n",
+    "GENERAL": "",
+    "CERTIFICATE": "",
+    "ENABLED": "0",
+    "MQTT_APP_CLIENT_ID": "Client_ID_1",
+    "MQTT_NAME": "MQTT_Name_1",
+    "MQTT_PASSWORD": "Password",
+    "MQTT_SERVER_HOST": "1.0.0.1",
+    "MQTT_DESTINATION_PORT": "1883",
+    "MQTT_TLS": "0",
+    "MQTT_DEBUG_PRINT": "1",
+    "CERTIFICATEFILE": "",
+    "TOPICS": []
+   }
+  },
+  {
+   "id": "unowiresensors",
+   "settings": {
+    "ID": "lclnnu478yrfr1qc4ta",
+    "DEBUG_PRINT": "0",
+    "SENSORS": []
+   }
+  },
+  {
+   "id": "sntp",
+   "settings": {
+    "ID": "lclnnu48tl5pap9bt3g",
+    "ENABLED": "1",
+    "DEBUGPRINT": "0",
+    "SNTP_SERVER": "216.239.35.0"
+   }
+  },
+  {
+   "id": "sock",
+   "settings": {
+    "ID": "lclnnu48wxa3d3k65ph"
+   }
+  },
+  {
+   "id": "web_dashboard",
+   "settings": {
+    "ID": "lclnnu48a9h45sekzvp",
+    "GENERAL": "",
+    "SETTINGS": "",
+    "CONSOLE": "",
+    "ENABLED": "1",
+    "TABLESENABLED": "1",
+    "SETTINGSENABLED": "1",
+    "WIDGETENABLED": "1",
+    "INTERVAL": "1",
+    "DASHBOARD_TITLE": "Turnstile",
+    "WIDGETS": [],
+    "USER": "admin",
+    "PASSWORD": "",
+    "GROUPS": [
+     {
+      "id": "luis_group",
+      "settings": {
+       "ID": "lclnnu4809uhir3297on",
+       "GROUPID": "networkgroup",
+       "NAME": "Network",
+       "SETTINGS": [
+        {
+         "id": "luis_item",
+         "settings": {
+          "ID": "lh8pxuu0ma8feq92b2",
+          "SETTINGID": "lh8ogbjzxk26yx0qqo",
+          "NAME": "Ethernet DHCP",
+          "CONTROL": "STATIC",
+          "OPTIONS": [
+           {
+            "id": "luis_item_option",
+            "settings": {
+             "ID": "ljrw33lrw44damc783i",
+             "LABEL": "Disabled",
+             "VALUE": "0"
+            }
+           },
+           {
+            "id": "luis_item_option",
+            "settings": {
+             "ID": "ljrw33lrvoyqtffbk6",
+             "LABEL": "Enabled",
+             "VALUE": "1"
+            }
+           }
+          ],
+          "VALIDATION": "",
+          "STATUS": "",
+          "READONLY": "0"
+         }
+        },
+        {
+         "id": "luis_item",
+         "settings": {
+          "ID": "lh8py240vp2t418hc08",
+          "SETTINGID": "lh8ogc79cbk55ogv44i",
+          "NAME": "Ethernet IP",
+          "CONTROL": "IPCTRL",
+          "OPTIONS": [
+           {
+            "id": "luis_item_option",
+            "settings": {
+             "ID": "lh8py2404052w4a27xp",
+             "LABEL": "OPTION_LABEL",
+             "VALUE": "0"
+            }
+           }
+          ],
+          "VALIDATION": "",
+          "STATUS": "",
+          "READONLY": "0"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "id": "luis_group",
+      "settings": {
+       "ID": "lh8py92k0qaburwmu3q",
+       "GROUPID": "accessgroup",
+       "NAME": "Turnstile",
+       "SETTINGS": [
+        {
+         "id": "luis_item",
+         "settings": {
+          "ID": "mxheurmwan6vzulp",
+          "SETTINGID": "mxheurlsea9pvnl5",
+          "NAME": "Server URL",
+          "CONTROL": "EDIT",
+          "OPTIONS": [
+           {
+            "id": "luis_item_option",
+            "settings": {
+             "ID": "mxheurmxou2db7yy",
+             "LABEL": "OPTION_LABEL",
+             "VALUE": "0"
+            }
+           }
+          ],
+          "FILEDIR": "/lfs",
+          "FILEACCEPT": "",
+          "VALIDATION": "",
+          "STATUS": "",
+          "READONLY": "0"
+         }
+        },
+        {
+         "id": "luis_item",
+         "settings": {
+          "ID": "mxheurmy8wc9xunp",
+          "SETTINGID": "mxheurludzp0fhtj",
+          "NAME": "Turnstile ID",
+          "CONTROL": "EDIT",
+          "OPTIONS": [
+           {
+            "id": "luis_item_option",
+            "settings": {
+             "ID": "mxheurmzj65k2705",
+             "LABEL": "OPTION_LABEL",
+             "VALUE": "0"
+            }
+           }
+          ],
+          "FILEDIR": "/lfs",
+          "FILEACCEPT": "",
+          "VALIDATION": "",
+          "STATUS": "",
+          "READONLY": "0"
+         }
+        },
+        {
+         "id": "luis_item",
+         "settings": {
+          "ID": "mxheurn08gzez6az",
+          "SETTINGID": "mxheurlwlz3i7d5c",
+          "NAME": "Poll period, s",
+          "CONTROL": "EDIT",
+          "OPTIONS": [
+           {
+            "id": "luis_item_option",
+            "settings": {
+             "ID": "mxheurn1tff5tjjm",
+             "LABEL": "OPTION_LABEL",
+             "VALUE": "0"
+            }
+           }
+          ],
+          "FILEDIR": "/lfs",
+          "FILEACCEPT": "",
+          "VALIDATION": "",
+          "STATUS": "",
+          "READONLY": "0"
+         }
+        },
+        {
+         "id": "luis_item",
+         "settings": {
+          "ID": "mxheurn2xxrwaupb",
+          "SETTINGID": "mxheurlyhpfd7qwc",
+          "NAME": "Open time, s",
+          "CONTROL": "EDIT",
+          "OPTIONS": [
+           {
+            "id": "luis_item_option",
+            "settings": {
+             "ID": "mxheurn3paha98jt",
+             "LABEL": "OPTION_LABEL",
+             "VALUE": "0"
+            }
+           }
+          ],
+          "FILEDIR": "/lfs",
+          "FILEACCEPT": "",
+          "VALIDATION": "",
+          "STATUS": "",
+          "READONLY": "0"
+         }
+        },
+        {
+         "id": "luis_item",
+         "settings": {
+          "ID": "mwewq480e53or8g",
+          "SETTINGID": "mwewq47m1fklm07",
+          "NAME": "Web Admin Password",
+          "CONTROL": "PASSWORD",
+          "OPTIONS": [
+           {
+            "id": "luis_item_option",
+            "settings": {
+             "ID": "mwewq4873fbnc6t",
+             "LABEL": "OPTION_LABEL",
+             "VALUE": "0"
+            }
+           }
+          ],
+          "FILEDIR": "/lfs",
+          "FILEACCEPT": "",
+          "VALIDATION": "",
+          "STATUS": "",
+          "READONLY": "0"
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "WEB_ADMIN_WIDGET_COLUMNS": "10",
+    "WEB_ADMIN_WIDGET_ROWS": "15",
+    "CONSOLE_PREVIEW": "device",
+    "TABLES": [
+     {
+      "id": "console_table_item",
+      "settings": {
+       "ID": "mxheurn4hf82e3wu",
+       "TABLE": "mxheurmpeklc8efg",
+       "NAME": "Cards"
+      }
+     },
+     {
+      "id": "console_table_item",
+      "settings": {
+       "ID": "mxheurn5j2t6j2vu",
+       "TABLE": "mxheurmrq4dvc13q",
+       "NAME": "Events to send"
+      }
+     }
+    ],
+    "WIDGET_GROUPS": []
+   }
+  },
+  {
+   "id": "luis",
+   "settings": {
+    "ID": "lclnnu4axbp1k48w0cj",
+    "ENABLED": "0",
+    "BTENABLED": "1",
+    "WEBENABLED": "0",
+    "START_ENABLED": "1",
+    "PASSWORD": "",
+    "GROUPS": []
+   }
+  },
+  {
+   "id": "ds_man",
+   "settings": {
+    "ID": "lclnnu4bynwwqe1r93",
+    "ENABLED": "0",
+    "GROUPS": [
+     {
+      "id": "luis_group",
+      "settings": {
+       "ID": "lclnnu4bqkj449o4jag",
+       "GROUPID": "GEN",
+       "NAME": "General",
+       "SETTINGS": []
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lcd_menu",
+   "settings": {
+    "ID": "lclnnu4c6devtjn6uev",
+    "ENABLED": "0",
+    "GROUPS": [
+     {
+      "id": "luis_group",
+      "settings": {
+       "ID": "lclnnu4copmougw4gmc",
+       "GROUPID": "group2",
+       "NAME": "General",
+       "SETTINGS": []
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lcd_graph",
+   "settings": {
+    "ID": "lclnnu4dyxmfuf3kmc",
+    "ENABLED": "0",
+    "MINY": "-100",
+    "MAXY": "100",
+    "STARTX": "0",
+    "STARTY": 0,
+    "WIDTH": 320,
+    "HEIGHT": 240,
+    "FILL": "#00ff00"
+   }
+  },
+  {
+   "id": "fd",
+   "settings": {
+    "ID": "lclnoc0lurnomapy5i",
+    "ENABLED": "1",
+    "FILES": "32",
+    "SECTORS": "100"
+   }
+  },
+  {
+   "id": "filenum",
+   "settings": {
+    "ID": "lclnoc0ls3zbpyxl6k"
+   }
+  },
+  {
+   "id": "firmware_upgrade",
+   "settings": {
+    "ID": "lclnoc0lmj35qk45ula"
+   }
+  },
+  {
+   "id": "linked_setting",
+   "settings": {
+    "ID": "lh8ogbkkrbz1cpgkiz8",
+    "SETTINGID": "DHCP",
+    "LINKEDSETTING": "lh8ogbjzxk26yx0qqo",
+    "FEATURE": "lclnkmknooot5jx0py"
+   }
+  },
+  {
+   "id": "linked_setting",
+   "settings": {
+    "ID": "lh8ogc7hg54koudupwe",
+    "SETTINGID": "IP",
+    "LINKEDSETTING": "lh8ogc79cbk55ogv44i",
+    "FEATURE": "lclnkmknooot5jx0py"
+   }
+  },
+  {
+   "id": "dhcp",
+   "settings": {
+    "ID": "lh8ogddvw7q0w3m91jc"
+   }
+  },
+  {
+   "id": "kp",
+   "settings": {
+    "ID": "lh8qh3pztuzmbz6alq"
+   }
+  },
+  {
+   "id": "http",
+   "settings": {
+    "ID": "lilciki9rern1jjn9x",
+    "ENABLED": "1",
+    "MAX_REQUESTS": "2",
+    "DEBUG_PRINT": "0"
+   }
+  },
+  {
+   "id": "dns",
+   "settings": {
+    "ID": "lilcikiytuk5t2dbcbd",
+    "ENABLED": "1",
+    "DNS_DEBUG_PRINT": "0"
+   }
+  },
+  {
+   "id": "display_lib",
+   "settings": {
+    "ID": "m8flozpwsvjwsuv5o9i"
+   }
+  },
+  {
+   "id": "stgcmd_lib",
+   "settings": {
+    "ID": "m8flozpw5acamrv45yd"
+   }
+  },
+  {
+   "id": "cgg",
+   "settings": {
+    "ID": "mank4tq6ru8w6pzcmcf",
+    "GENERAL": "",
+    "SETTINGS": "",
+    "CONSOLE": "",
+    "ADVANCED": "",
+    "ENABLED": "0",
+    "SERVER": "192.168.1.139",
+    "SERVER_PORT": "1883",
+    "USERNAME": "",
+    "PASSWORD": "",
+    "DEBUG_PRINT": "0",
+    "WIDGETS": [],
+    "INTERVAL": "1",
+    "TLS": "0",
+    "GROUPS": [
+     {
+      "id": "luis_group",
+      "settings": {
+       "ID": "mank4tq6spm03cq5i7",
+       "GROUPID": "group4",
+       "NAME": "General",
+       "SETTINGS": []
+      }
+     }
+    ],
+    "CONSOLE_PREVIEW": "cloud",
+    "TABLES": []
+   }
+  },
+  {
+   "id": "custom_features",
+   "settings": {
+    "ID": "mank4tqbwzmmzcxjs3c",
+    "FEATURES": []
+   }
+  },
+  {
+   "id": "linked_setting",
+   "settings": {
+    "ID": "mwewq48e00xgpw7",
+    "SETTINGID": "PASSWORD",
+    "LINKEDSETTING": "mwewq47m1fklm07",
+    "FEATURE": "lclnnu48a9h45sekzvp"
+   }
+  },
+  {
+   "id": "tibbit_08",
+   "settings": {
+    "ID": "mxheurlefue6aye5",
+    "SOCKET": "1",
+    "TIBBIT": "08",
+    "PLATFORM": "",
+    "NAME": "T08_S1",
+    "MODE": "PL_SER_MODE_WIEGAND",
+    "TXBUF": "1",
+    "RXBUF": "1"
+   }
+  },
+  {
+   "id": "tibbit_08",
+   "settings": {
+    "ID": "mxheurlfnlfbbsot",
+    "SOCKET": "3",
+    "TIBBIT": "08",
+    "PLATFORM": "",
+    "NAME": "T08_S3",
+    "MODE": "PL_SER_MODE_WIEGAND",
+    "TXBUF": "1",
+    "RXBUF": "1"
+   }
+  },
+  {
+   "id": "tibbit_20",
+   "settings": {
+    "ID": "mxheurlgr3lqv9d2",
+    "SOCKET": "2",
+    "TIBBIT": "20",
+    "PLATFORM": ""
+   }
+  },
+  {
+   "id": "tibbit_20",
+   "settings": {
+    "ID": "mxheurlhtorjdyr7",
+    "SOCKET": "6",
+    "TIBBIT": "20",
+    "PLATFORM": ""
+   }
+  },
+  {
+   "id": "tibbit_03_1",
+   "settings": {
+    "ID": "mxheurli49mz8iei",
+    "SOCKET": "5",
+    "TIBBIT": "03_1",
+    "PLATFORM": "",
+    "NAME": "T03_1_S5",
+    "L1NAME": "p1_in_open",
+    "L2NAME": "p1_out_open"
+   }
+  },
+  {
+   "id": "tibbit_54",
+   "settings": {
+    "ID": "mxheurljm17qyrv2",
+    "SOCKET": "7",
+    "TIBBIT": "54",
+    "PLATFORM": "",
+    "NAME": "T54_S7",
+    "L1NAME": "p1_in_pass",
+    "L1MODE": "1",
+    "L2NAME": "p1_out_pass",
+    "L2MODE": "1",
+    "L3NAME": "fire_alarm",
+    "L3MODE": "0",
+    "L4NAME": "spare1b",
+    "L4MODE": "0",
+    "INTEDGE": "INT_EDGE_LOW"
+   }
+  },
+  {
+   "id": "tibbit_09",
+   "settings": {
+    "ID": "mxheurlkc4lfy2h3",
+    "SOCKET": "11",
+    "TIBBIT": "09",
+    "PLATFORM": ""
+   }
+  },
+  {
+   "id": "tibbit_18",
+   "settings": {
+    "ID": "mxheurll6m2dpjqz",
+    "SOCKET": "12",
+    "TIBBIT": "18",
+    "PLATFORM": ""
+   }
+  },
+  {
+   "id": "node_system",
+   "settings": {
+    "ID": "mxheurnakfsqk917",
+    "DISPLAY_NAME": "Boot",
+    "FEATURE": "",
+    "X": -900,
+    "Y": -300,
+    "INPUTS": [
+     {
+      "id": "node_port",
+      "settings": {
+       "ID": "mxheurn62xfe6ybd",
+       "NAME": "Halt",
+       "PORTID": "sys.halt",
+       "PARAMS": []
+      }
+     },
+     {
+      "id": "node_port",
+      "settings": {
+       "ID": "mxheurn7dj3f41ia",
+       "NAME": "Reboot",
+       "PORTID": "sys.reboot",
+       "PARAMS": []
+      }
+     }
+    ],
+    "OUTPUTS": [
+     {
+      "id": "node_port",
+      "settings": {
+       "ID": "mxheurn8ro80gh8n",
+       "NAME": "Boot Complete",
+       "PORTID": "boot",
+       "PARAMS": []
+      }
+     },
+     {
+      "id": "node_port",
+      "settings": {
+       "ID": "mxheurn90z4fjcja",
+       "NAME": "System tick",
+       "PORTID": "on_sys_timer",
+       "PARAMS": []
+      }
+     }
+    ],
+    "GROUP": "",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurnbx18cnnwr",
+    "DISPLAY_NAME": "Boot counter +1",
+    "FEATURE": "",
+    "X": -600,
+    "Y": -300,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurncgene90ha",
+       "ARGVALUE": "{{$mxheurm1avdzxxn3}}+1",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurm1avdzxxn3"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurnd1ywo3rve",
+    "DISPLAY_NAME": "Event numbers of this boot",
+    "FEATURE": "",
+    "X": -300,
+    "Y": -300,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurnecrl8wm7a",
+       "ARGVALUE": "{{$mxheurm1avdzxxn3}}*100000",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmfr46ljn69"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurnfr54yyl8c",
+    "DISPLAY_NAME": "Start polling",
+    "FEATURE": "",
+    "X": 0,
+    "Y": -300,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurng4vepaw4g",
+       "ARGVALUE": "{{$mxheurlxrvs4h2hy}}",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmngi0aphdo"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurnhzq77xz3n",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurnakfsqk917",
+    "SOURCE_PORT": "boot",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurnbx18cnnwr",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurnie8ou9rnx",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurnbx18cnnwr",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurnd1ywo3rve",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurnjtswjbagf",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurnd1ywo3rve",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurnfr54yyl8c",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_wiegand",
+   "settings": {
+    "ID": "mxheurnkkgmtg0jw",
+    "DISPLAY_NAME": "Reader 1: passage 1 in",
+    "FEATURE": "",
+    "X": -900,
+    "Y": 0,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [],
+    "TIBBIT": "mxheurlefue6aye5",
+    "FORMAT": "hex"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurnlysjwzd58",
+    "DISPLAY_NAME": "Remember card",
+    "FEATURE": "",
+    "X": -600,
+    "Y": 0,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurnm107uo7nk",
+       "ARGVALUE": "{{$id_code}}",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurm2e1rl0riy"
+   }
+  },
+  {
+   "id": "node_table",
+   "settings": {
+    "ID": "mxheurnnql50b735",
+    "DISPLAY_NAME": "Card allowed?",
+    "FEATURE": "",
+    "X": -300,
+    "Y": 0,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurnodum5u5xg",
+       "ARGVALUE": "{{$mxheurm2e1rl0riy}}",
+       "TARGETPARAM": "field_value"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurnp94vd9kzd",
+       "ARGVALUE": "0",
+       "TARGETPARAM": "find_index"
+      }
+     }
+    ],
+    "TABLE": "mxheurmpeklc8efg",
+    "WRAPAROUND": "0",
+    "FIELD_NAME": "card",
+    "OPERATOR": "PL_FD_FIND_EQUAL"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurnqznrm047w",
+    "DISPLAY_NAME": "Card of this pass",
+    "FEATURE": "",
+    "X": 0,
+    "Y": 0,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurnrerd1fqir",
+       "ARGVALUE": "{{$mxheurm2e1rl0riy}}",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurm4xckuezg5"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurns6d5nuu79",
+    "DISPLAY_NAME": "Open direction",
+    "FEATURE": "",
+    "X": 300,
+    "Y": 0,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurntf6ttd1a0",
+       "ARGVALUE": "0",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurlm7ho5eoye"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurnuc29qr442",
+    "DISPLAY_NAME": "Wait for the pass",
+    "FEATURE": "",
+    "X": 600,
+    "Y": 0,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurnvm36fxuyd",
+       "ARGVALUE": "{{$mxheurlzp99ki7hl}}",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmjqjnizrqd"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurnwq46v2ezh",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurnkkgmtg0jw",
+    "SOURCE_PORT": "data_available",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurnlysjwzd58",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurnxiylus7h1",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurnlysjwzd58",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurnnql50b735",
+    "TARGET_PORT": "tbl_record_find",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurnybvv4kaqu",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurnnql50b735",
+    "SOURCE_PORT": "tbl_record_found",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurnqznrm047w",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurnz0ab140yu",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurnqznrm047w",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurns6d5nuu79",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheuro0qg1re3e3",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurns6d5nuu79",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurnuc29qr442",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_timer_completed",
+   "settings": {
+    "ID": "mxheuro1jybn0zym",
+    "DISPLAY_NAME": "Open time over: passage 1 in",
+    "FEATURE": "",
+    "X": -900,
+    "Y": 140,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [],
+    "TIMER": "mxheurmi4rgr7kz0"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheuro21ry1oyha",
+    "DISPLAY_NAME": "Close direction",
+    "FEATURE": "",
+    "X": -600,
+    "Y": 140,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheuro3hzfpmak4",
+       "ARGVALUE": "1",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurlm7ho5eoye"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheuro4a3hw9165",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheuro1jybn0zym",
+    "SOURCE_PORT": "timer_complete",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheuro21ry1oyha",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_keypad",
+   "settings": {
+    "ID": "mxheuro53eo7aytg",
+    "DISPLAY_NAME": "Pass done: passage 1 in",
+    "FEATURE": "",
+    "X": -900,
+    "Y": 280,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [],
+    "BUTTON": "p1_in_pass_kp"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheuro6kuebnwvv",
+    "DISPLAY_NAME": "Close direction",
+    "FEATURE": "",
+    "X": -600,
+    "Y": 280,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheuro7vsu8o28j",
+       "ARGVALUE": "1",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurlm7ho5eoye"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheuro8xjmwkkb3",
+    "DISPLAY_NAME": "Stop open timer",
+    "FEATURE": "",
+    "X": -300,
+    "Y": 280,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheuro9forqowh9",
+       "ARGVALUE": "0",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmjqjnizrqd"
+   }
+  },
+  {
+   "id": "node_datetime",
+   "settings": {
+    "ID": "mxheuroahjk5z14c",
+    "DISPLAY_NAME": "Time of pass",
+    "FEATURE": "",
+    "X": 0,
+    "Y": 280,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_datetime_format",
+   "settings": {
+    "ID": "mxheurobv5zlwwtm",
+    "DISPLAY_NAME": "Time as text",
+    "FEATURE": "",
+    "X": 300,
+    "Y": 280,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurockpeire0z",
+       "ARGVALUE": "{{$time_now}}",
+       "TARGETPARAM": "time_variable"
+      }
+     }
+    ],
+    "FORMAT": "YYYY-MM-DDTHH:mm:ss"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurodo51mlhzo",
+    "DISPLAY_NAME": "Remember time",
+    "FEATURE": "",
+    "X": 600,
+    "Y": 280,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheuroewd5levp4",
+       "ARGVALUE": "{{$time_str}}",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmgtaz8au5i"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurof27118c9x",
+    "DISPLAY_NAME": "Next event number",
+    "FEATURE": "",
+    "X": 900,
+    "Y": 280,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurog8tmpjda2",
+       "ARGVALUE": "{{$mxheurmfr46ljn69}}+1",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmfr46ljn69"
+   }
+  },
+  {
+   "id": "node_table_insert",
+   "settings": {
+    "ID": "mxheurohe49hyfba",
+    "DISPLAY_NAME": "Queue the event",
+    "FEATURE": "",
+    "X": 1200,
+    "Y": 280,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheuroishy2zhri",
+       "ARGVALUE": "{{$mxheurmfr46ljn69}}",
+       "TARGETPARAM": "eid"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheuroj49gv8myf",
+       "ARGVALUE": "{{$mxheurmgtaz8au5i}}",
+       "TARGETPARAM": "ts"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurokmji5htf0",
+       "ARGVALUE": "1",
+       "TARGETPARAM": "dir"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurolf1lc8abb",
+       "ARGVALUE": "{{$mxheurm4xckuezg5}}",
+       "TARGETPARAM": "card"
+      }
+     }
+    ],
+    "TABLE": "mxheurmrq4dvc13q"
+   }
+  },
+  {
+   "id": "node_command_trigger",
+   "settings": {
+    "ID": "mxheuromkftkxduh",
+    "DISPLAY_NAME": "Send now",
+    "FEATURE": "",
+    "X": 1500,
+    "Y": 280,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheuronllpr855q",
+       "ARGVALUE": "",
+       "TARGETPARAM": "data"
+      }
+     }
+    ],
+    "COMMAND": "mxheurmo5xmwqprq"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurook8m8oct8",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheuro53eo7aytg",
+    "SOURCE_PORT": "on_kp",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheuro6kuebnwvv",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheuropauu44utc",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheuro6kuebnwvv",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheuro8xjmwkkb3",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheuroq9u417ko2",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheuro8xjmwkkb3",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheuroahjk5z14c",
+    "TARGET_PORT": "timestamp_get",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurorpz1054ay",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheuroahjk5z14c",
+    "SOURCE_PORT": "timestamp_now",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurobv5zlwwtm",
+    "TARGET_PORT": "time_format",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurosoq4p3p2r",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurobv5zlwwtm",
+    "SOURCE_PORT": "time_str",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurodo51mlhzo",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurot9omrkyav",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurodo51mlhzo",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurof27118c9x",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurou64umsmyp",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurof27118c9x",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurohe49hyfba",
+    "TARGET_PORT": "tbl_add",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurovmateue1z",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurohe49hyfba",
+    "SOURCE_PORT": "done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheuromkftkxduh",
+    "TARGET_PORT": "command_trigger",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_wiegand",
+   "settings": {
+    "ID": "mxheurowuyjsycmf",
+    "DISPLAY_NAME": "Reader 2: passage 1 out",
+    "FEATURE": "",
+    "X": -900,
+    "Y": 420,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [],
+    "TIBBIT": "mxheurlfnlfbbsot",
+    "FORMAT": "hex"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurox9l9qpd0n",
+    "DISPLAY_NAME": "Remember card",
+    "FEATURE": "",
+    "X": -600,
+    "Y": 420,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheuroy3iq3mvkv",
+       "ARGVALUE": "{{$id_code}}",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurm3rlj6i00d"
+   }
+  },
+  {
+   "id": "node_table",
+   "settings": {
+    "ID": "mxheurozaosg6njw",
+    "DISPLAY_NAME": "Card allowed?",
+    "FEATURE": "",
+    "X": -300,
+    "Y": 420,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurp0epzvt2yr",
+       "ARGVALUE": "{{$mxheurm3rlj6i00d}}",
+       "TARGETPARAM": "field_value"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurp1mpg46ilz",
+       "ARGVALUE": "0",
+       "TARGETPARAM": "find_index"
+      }
+     }
+    ],
+    "TABLE": "mxheurmpeklc8efg",
+    "WRAPAROUND": "0",
+    "FIELD_NAME": "card",
+    "OPERATOR": "PL_FD_FIND_EQUAL"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurp2ojzo14j1",
+    "DISPLAY_NAME": "Card of this pass",
+    "FEATURE": "",
+    "X": 0,
+    "Y": 420,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurp3jodjk17c",
+       "ARGVALUE": "{{$mxheurm3rlj6i00d}}",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurm5fg7mldcq"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurp4nns8y24y",
+    "DISPLAY_NAME": "Open direction",
+    "FEATURE": "",
+    "X": 300,
+    "Y": 420,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurp592kyene5",
+       "ARGVALUE": "0",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurlnpc5lzobq"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurp6n80m2dmi",
+    "DISPLAY_NAME": "Wait for the pass",
+    "FEATURE": "",
+    "X": 600,
+    "Y": 420,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurp7hw911gct",
+       "ARGVALUE": "{{$mxheurlzp99ki7hl}}",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmlbtn2za5z"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurp8jiy9ge1s",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurowuyjsycmf",
+    "SOURCE_PORT": "data_available",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurox9l9qpd0n",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurp93faudaqp",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurox9l9qpd0n",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurozaosg6njw",
+    "TARGET_PORT": "tbl_record_find",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurpa6ywnbb7h",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurozaosg6njw",
+    "SOURCE_PORT": "tbl_record_found",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurp2ojzo14j1",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurpbufrxdixk",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurp2ojzo14j1",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurp4nns8y24y",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurpccqztmijq",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurp4nns8y24y",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurp6n80m2dmi",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_timer_completed",
+   "settings": {
+    "ID": "mxheurpd0283sd1z",
+    "DISPLAY_NAME": "Open time over: passage 1 out",
+    "FEATURE": "",
+    "X": -900,
+    "Y": 560,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [],
+    "TIMER": "mxheurmkgw666vse"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurpehl8hdl9r",
+    "DISPLAY_NAME": "Close direction",
+    "FEATURE": "",
+    "X": -600,
+    "Y": 560,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurpfpc57iazd",
+       "ARGVALUE": "1",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurlnpc5lzobq"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurpgynhbs7m3",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurpd0283sd1z",
+    "SOURCE_PORT": "timer_complete",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurpehl8hdl9r",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_keypad",
+   "settings": {
+    "ID": "mxheurphsrg48ea5",
+    "DISPLAY_NAME": "Pass done: passage 1 out",
+    "FEATURE": "",
+    "X": -900,
+    "Y": 700,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [],
+    "BUTTON": "p1_out_pass_kp"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurpi1uzhq09a",
+    "DISPLAY_NAME": "Close direction",
+    "FEATURE": "",
+    "X": -600,
+    "Y": 700,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurpjldtcfm1n",
+       "ARGVALUE": "1",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurlnpc5lzobq"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurpkjof39mst",
+    "DISPLAY_NAME": "Stop open timer",
+    "FEATURE": "",
+    "X": -300,
+    "Y": 700,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurploc1fwxf8",
+       "ARGVALUE": "0",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmlbtn2za5z"
+   }
+  },
+  {
+   "id": "node_datetime",
+   "settings": {
+    "ID": "mxheurpm6ieq0ovx",
+    "DISPLAY_NAME": "Time of pass",
+    "FEATURE": "",
+    "X": 0,
+    "Y": 700,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_datetime_format",
+   "settings": {
+    "ID": "mxheurpnw1if4q0p",
+    "DISPLAY_NAME": "Time as text",
+    "FEATURE": "",
+    "X": 300,
+    "Y": 700,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurpoyjdfdtvu",
+       "ARGVALUE": "{{$time_now}}",
+       "TARGETPARAM": "time_variable"
+      }
+     }
+    ],
+    "FORMAT": "YYYY-MM-DDTHH:mm:ss"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurppyrfdboyp",
+    "DISPLAY_NAME": "Remember time",
+    "FEATURE": "",
+    "X": 600,
+    "Y": 700,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurpqkly4qdtk",
+       "ARGVALUE": "{{$time_str}}",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmgtaz8au5i"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurpr2lmthq41",
+    "DISPLAY_NAME": "Next event number",
+    "FEATURE": "",
+    "X": 900,
+    "Y": 700,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurpsyg6mnt5n",
+       "ARGVALUE": "{{$mxheurmfr46ljn69}}+1",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmfr46ljn69"
+   }
+  },
+  {
+   "id": "node_table_insert",
+   "settings": {
+    "ID": "mxheurptbs1waf1x",
+    "DISPLAY_NAME": "Queue the event",
+    "FEATURE": "",
+    "X": 1200,
+    "Y": 700,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurpuu4t7sldf",
+       "ARGVALUE": "{{$mxheurmfr46ljn69}}",
+       "TARGETPARAM": "eid"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurpvtk9phavi",
+       "ARGVALUE": "{{$mxheurmgtaz8au5i}}",
+       "TARGETPARAM": "ts"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurpw6yyw2s2d",
+       "ARGVALUE": "2",
+       "TARGETPARAM": "dir"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurpxrae2kvko",
+       "ARGVALUE": "{{$mxheurm5fg7mldcq}}",
+       "TARGETPARAM": "card"
+      }
+     }
+    ],
+    "TABLE": "mxheurmrq4dvc13q"
+   }
+  },
+  {
+   "id": "node_command_trigger",
+   "settings": {
+    "ID": "mxheurpy0m3yymyn",
+    "DISPLAY_NAME": "Send now",
+    "FEATURE": "",
+    "X": 1500,
+    "Y": 700,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurpzcaspz6lx",
+       "ARGVALUE": "",
+       "TARGETPARAM": "data"
+      }
+     }
+    ],
+    "COMMAND": "mxheurmo5xmwqprq"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurq0rz9bruot",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurphsrg48ea5",
+    "SOURCE_PORT": "on_kp",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurpi1uzhq09a",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurq1lo6kgacn",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurpi1uzhq09a",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurpkjof39mst",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurq29s98q329",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurpkjof39mst",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurpm6ieq0ovx",
+    "TARGET_PORT": "timestamp_get",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurq3hy38g4e2",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurpm6ieq0ovx",
+    "SOURCE_PORT": "timestamp_now",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurpnw1if4q0p",
+    "TARGET_PORT": "time_format",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurq4ynev6rpw",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurpnw1if4q0p",
+    "SOURCE_PORT": "time_str",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurppyrfdboyp",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurq5ixeioxfu",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurppyrfdboyp",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurpr2lmthq41",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurq6nw8hl15r",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurpr2lmthq41",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurptbs1waf1x",
+    "TARGET_PORT": "tbl_add",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurq7p472ggno",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurptbs1waf1x",
+    "SOURCE_PORT": "done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurpy0m3yymyn",
+    "TARGET_PORT": "command_trigger",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_variable_changed",
+   "settings": {
+    "ID": "mxheurq8gzjxbkqs",
+    "DISPLAY_NAME": "Fire alarm input",
+    "FEATURE": "",
+    "X": -900,
+    "Y": 840,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [],
+    "VARIABLE": "mxheurlqpl4r7nni"
+   }
+  },
+  {
+   "id": "node_comparison",
+   "settings": {
+    "ID": "mxheurq9pq07be9p",
+    "DISPLAY_NAME": "Fire?",
+    "FEATURE": "",
+    "X": -600,
+    "Y": 840,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurqau3d8uh4q",
+       "ARGVALUE": "{{$mxheurlqpl4r7nni}}",
+       "TARGETPARAM": "operand1"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurqbq8uvabng",
+       "ARGVALUE": "=",
+       "TARGETPARAM": "operator"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurqc9lavpicw",
+       "ARGVALUE": "0",
+       "TARGETPARAM": "operand2"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurqdqo8f4s28",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurq8gzjxbkqs",
+    "SOURCE_PORT": "variable_changed",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurq9pq07be9p",
+    "TARGET_PORT": "comp",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurqeg71tpzpc",
+    "DISPLAY_NAME": "Free pass",
+    "FEATURE": "",
+    "X": -300,
+    "Y": 780,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurqf5mu0q3y9",
+       "ARGVALUE": "0",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurlm7ho5eoye"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurqgsua57dqp",
+    "DISPLAY_NAME": "Back to normal",
+    "FEATURE": "",
+    "X": -300,
+    "Y": 900,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurqhtzy1dcqq",
+       "ARGVALUE": "1",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurlm7ho5eoye"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurqijpx62f5b",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurq9pq07be9p",
+    "SOURCE_PORT": "true_output",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurqeg71tpzpc",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurqjg6mooxp4",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurq9pq07be9p",
+    "SOURCE_PORT": "false_output",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurqgsua57dqp",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurqkxz6srxwc",
+    "DISPLAY_NAME": "Free pass",
+    "FEATURE": "",
+    "X": 0,
+    "Y": 780,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurqls631y7bz",
+       "ARGVALUE": "0",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurlnpc5lzobq"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurqm1n6jbkwn",
+    "DISPLAY_NAME": "Back to normal",
+    "FEATURE": "",
+    "X": 0,
+    "Y": 900,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurqnaho5j0gj",
+       "ARGVALUE": "1",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurlnpc5lzobq"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurqoq9scwkq8",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurqeg71tpzpc",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurqkxz6srxwc",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurqp5w72vvyr",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurqgsua57dqp",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurqm1n6jbkwn",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_timer_completed",
+   "settings": {
+    "ID": "mxheurqqkviau5yw",
+    "DISPLAY_NAME": "Poll period",
+    "FEATURE": "",
+    "X": -900,
+    "Y": 1140,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [],
+    "TIMER": "mxheurmmsjoz4eqf"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurqrzl7hmms3",
+    "DISPLAY_NAME": "Restart poll timer",
+    "FEATURE": "",
+    "X": -600,
+    "Y": 1140,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurqsof9oww4q",
+       "ARGVALUE": "{{$mxheurlxrvs4h2hy}}",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmngi0aphdo"
+   }
+  },
+  {
+   "id": "node_command_trigger",
+   "settings": {
+    "ID": "mxheurqtu5vonjdx",
+    "DISPLAY_NAME": "Sync",
+    "FEATURE": "",
+    "X": -300,
+    "Y": 1140,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurquhxqyjhj5",
+       "ARGVALUE": "",
+       "TARGETPARAM": "data"
+      }
+     }
+    ],
+    "COMMAND": "mxheurmo5xmwqprq"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurqvmt2ytg5y",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurqqkviau5yw",
+    "SOURCE_PORT": "timer_complete",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurqrzl7hmms3",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurqw96rty2dk",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurqrzl7hmms3",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurqtu5vonjdx",
+    "TARGET_PORT": "command_trigger",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_command_triggered",
+   "settings": {
+    "ID": "mxheurqxodfx6p2f",
+    "DISPLAY_NAME": "SYNC",
+    "FEATURE": "",
+    "X": -900,
+    "Y": 1440,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [],
+    "COMMAND": "mxheurmo5xmwqprq"
+   }
+  },
+  {
+   "id": "node_comparison",
+   "settings": {
+    "ID": "mxheurqyw18anqx2",
+    "DISPLAY_NAME": "No request in progress?",
+    "FEATURE": "",
+    "X": -600,
+    "Y": 1440,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurqz8v0z3thh",
+       "ARGVALUE": "{{$mxheurmevjevbh4w}}",
+       "TARGETPARAM": "operand1"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurr0elr32d24",
+       "ARGVALUE": "=",
+       "TARGETPARAM": "operator"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurr1wcgbj1u5",
+       "ARGVALUE": "0",
+       "TARGETPARAM": "operand2"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurr2qsjnu5xb",
+    "DISPLAY_NAME": "Request in progress",
+    "FEATURE": "",
+    "X": -300,
+    "Y": 1440,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurr4mt4wcq4g",
+       "ARGVALUE": "1",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmevjevbh4w"
+   }
+  },
+  {
+   "id": "node_table",
+   "settings": {
+    "ID": "mxheurr562gphtl0",
+    "DISPLAY_NAME": "Any event waiting?",
+    "FEATURE": "",
+    "X": 0,
+    "Y": 1440,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurr6r04alfqe",
+       "ARGVALUE": "",
+       "TARGETPARAM": "field_value"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurr76bjqjv05",
+       "ARGVALUE": "0",
+       "TARGETPARAM": "find_index"
+      }
+     }
+    ],
+    "TABLE": "mxheurmrq4dvc13q",
+    "WRAPAROUND": "0",
+    "FIELD_NAME": "eid",
+    "OPERATOR": "PL_FD_FIND_NOT_EQUAL"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurr8cmfcpjcz",
+    "DISPLAY_NAME": "Body with event",
+    "FEATURE": "",
+    "X": 300,
+    "Y": 1360,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurr9rhxx5w51",
+       "ARGVALUE": "dev={{$mxheurlv3vyqnq3d}}&ack={{$mxheurmciv22magu}}&eid={{$eid}}&ts={{$ts}}&dir={{$dir}}&card={{$card}}",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurm62bx6jbdh"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurrag9sdja91",
+    "DISPLAY_NAME": "Body without event",
+    "FEATURE": "",
+    "X": 300,
+    "Y": 1520,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurrbhi8vkuhp",
+       "ARGVALUE": "dev={{$mxheurlv3vyqnq3d}}&ack={{$mxheurmciv22magu}}",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurm62bx6jbdh"
+   }
+  },
+  {
+   "id": "node_http",
+   "settings": {
+    "ID": "mxheurrdnmlb4ig1",
+    "DISPLAY_NAME": "HTTPS request to the server",
+    "FEATURE": "",
+    "X": 600,
+    "Y": 1440,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurre2kpf9rkj",
+       "ARGVALUE": "{{$mxheurm62bx6jbdh}}",
+       "TARGETPARAM": "data"
+      }
+     }
+    ],
+    "URL": "{{$mxheurlt6zm6e7u7}}",
+    "METHOD": "HTTP_POST",
+    "HEADERS": [
+     {
+      "id": "http_header",
+      "settings": {
+       "ID": "mxheurrcoem0sxyw",
+       "NAME": "Content-Type",
+       "VALUE": "application/x-www-form-urlencoded"
+      }
+     }
+    ],
+    "CERTIFICATEFILE": ""
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurrfmr7yups9",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurqxodfx6p2f",
+    "SOURCE_PORT": "on_command_triggered",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurqyw18anqx2",
+    "TARGET_PORT": "comp",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurrgwsq3vr4g",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurqyw18anqx2",
+    "SOURCE_PORT": "true_output",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurr2qsjnu5xb",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurrh9mwcypxp",
+    "DISPLAY_NAME": "Clear old answer",
+    "FEATURE": "",
+    "X": -150,
+    "Y": 1560,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurrii7g4znvi",
+       "ARGVALUE": "",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurm7vwaym7u5"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurrjnzn5tz7e",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurr2qsjnu5xb",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurrh9mwcypxp",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurrk036cyux8",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurrh9mwcypxp",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurr562gphtl0",
+    "TARGET_PORT": "tbl_record_find",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurrliusub6sk",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurr562gphtl0",
+    "SOURCE_PORT": "tbl_record_found",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurr8cmfcpjcz",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurrmb4ay9f7l",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurr562gphtl0",
+    "SOURCE_PORT": "tbl_record_not_found",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurrag9sdja91",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurrnn5ikyyfw",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurr8cmfcpjcz",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurrdnmlb4ig1",
+    "TARGET_PORT": "http_request_start",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurroe3hbkkpc",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurrag9sdja91",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurrdnmlb4ig1",
+    "TARGET_PORT": "http_request_start",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurrp0sjxdz20",
+    "DISPLAY_NAME": "Keep the answer",
+    "FEATURE": "",
+    "X": 900,
+    "Y": 1320,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurrqsvr5hn4o",
+       "ARGVALUE": "{{$data}}",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurm7vwaym7u5"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurrrkgaqla2s",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurrdnmlb4ig1",
+    "SOURCE_PORT": "http_data_arrival",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurrp0sjxdz20",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurrsvb8n1zur",
+    "DISPLAY_NAME": "Request finished (error)",
+    "FEATURE": "",
+    "X": 900,
+    "Y": 1560,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurrt0rk9j2im",
+       "ARGVALUE": "0",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmevjevbh4w"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurruidnjuy4c",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurrdnmlb4ig1",
+    "SOURCE_PORT": "http_error",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurrsvb8n1zur",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurrvp2ihvyiw",
+    "DISPLAY_NAME": "Request finished",
+    "FEATURE": "",
+    "X": -900,
+    "Y": 1740,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurrwxnn92oqd",
+       "ARGVALUE": "0",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmevjevbh4w"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurrx37fe8jdy",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurrdnmlb4ig1",
+    "SOURCE_PORT": "http_complete",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurrvp2ihvyiw",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_json_get_string",
+   "settings": {
+    "ID": "mxheurry62fn0k68",
+    "DISPLAY_NAME": "Read \"ack\"",
+    "FEATURE": "",
+    "X": -600,
+    "Y": 1740,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [],
+    "JSON_STRING": "{{$mxheurm7vwaym7u5}}",
+    "KEY": "ack"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurrz5hnmysf4",
+    "DISPLAY_NAME": "Keep ack",
+    "FEATURE": "",
+    "X": -450,
+    "Y": 1860,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurs0wy10ej1d",
+       "ARGVALUE": "{{$json_value}}",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurm8xqsq432p"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurs1v6iqh70s",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurrvp2ihvyiw",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurry62fn0k68",
+    "TARGET_PORT": "json_get_string",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurs2db85e385",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurry62fn0k68",
+    "SOURCE_PORT": "value_output",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurrz5hnmysf4",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_json_get_string",
+   "settings": {
+    "ID": "mxheurs3m672432s",
+    "DISPLAY_NAME": "Read \"id\"",
+    "FEATURE": "",
+    "X": -300,
+    "Y": 1740,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [],
+    "JSON_STRING": "{{$mxheurm7vwaym7u5}}",
+    "KEY": "id"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurs4sp0dgm6p",
+    "DISPLAY_NAME": "Keep id",
+    "FEATURE": "",
+    "X": -150,
+    "Y": 1860,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurs5cucm9iu7",
+       "ARGVALUE": "{{$json_value}}",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurm9vsomr42u"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurs6lfn0a4ls",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurrz5hnmysf4",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurs3m672432s",
+    "TARGET_PORT": "json_get_string",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurs77d9mpfp3",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurs3m672432s",
+    "SOURCE_PORT": "value_output",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurs4sp0dgm6p",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_json_get_string",
+   "settings": {
+    "ID": "mxheurs85iqdo00l",
+    "DISPLAY_NAME": "Read \"cmd\"",
+    "FEATURE": "",
+    "X": 0,
+    "Y": 1740,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [],
+    "JSON_STRING": "{{$mxheurm7vwaym7u5}}",
+    "KEY": "cmd"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurs9wgw2fvte",
+    "DISPLAY_NAME": "Keep cmd",
+    "FEATURE": "",
+    "X": 150,
+    "Y": 1860,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheursah5fqywwp",
+       "ARGVALUE": "{{$json_value}}",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmazcjvpi49"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheursbdq0lebf7",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurs4sp0dgm6p",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurs85iqdo00l",
+    "TARGET_PORT": "json_get_string",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheursc9noihstd",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurs85iqdo00l",
+    "SOURCE_PORT": "value_output",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurs9wgw2fvte",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_json_get_string",
+   "settings": {
+    "ID": "mxheursdxjr5j4v3",
+    "DISPLAY_NAME": "Read \"card\"",
+    "FEATURE": "",
+    "X": 300,
+    "Y": 1740,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [],
+    "JSON_STRING": "{{$mxheurm7vwaym7u5}}",
+    "KEY": "card"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurseu5rp4qpx",
+    "DISPLAY_NAME": "Keep card",
+    "FEATURE": "",
+    "X": 450,
+    "Y": 1860,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheursfcyro1nvx",
+       "ARGVALUE": "{{$json_value}}",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmbhqsuh4xw"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheursgkh7za9ye",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurs9wgw2fvte",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheursdxjr5j4v3",
+    "TARGET_PORT": "json_get_string",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheursh5bhb2lc4",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheursdxjr5j4v3",
+    "SOURCE_PORT": "value_output",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurseu5rp4qpx",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheursii0ojjysd",
+    "DISPLAY_NAME": "Nothing more yet",
+    "FEATURE": "",
+    "X": 600,
+    "Y": 1740,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheursjm8xuii2b",
+       "ARGVALUE": "0",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmhrac0q1sy"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurskmcp7gmb7",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurseu5rp4qpx",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheursii0ojjysd",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_comparison",
+   "settings": {
+    "ID": "mxheurslz3ixixb1",
+    "DISPLAY_NAME": "cmd = add?",
+    "FEATURE": "",
+    "X": 900,
+    "Y": 1740,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheursmxm8bjx29",
+       "ARGVALUE": "{{$mxheurmazcjvpi49}}",
+       "TARGETPARAM": "operand1"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheursn74j2zwqe",
+       "ARGVALUE": "=",
+       "TARGETPARAM": "operator"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheursoghbati3m",
+       "ARGVALUE": "add",
+       "TARGETPARAM": "operand2"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurspewqmivz4",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheursii0ojjysd",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurslz3ixixb1",
+    "TARGET_PORT": "comp",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_table_insert",
+   "settings": {
+    "ID": "mxheursq50h3w06s",
+    "DISPLAY_NAME": "Add card",
+    "FEATURE": "",
+    "X": 1050,
+    "Y": 1900,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheursrbp236uth",
+       "ARGVALUE": "{{$mxheurmbhqsuh4xw}}",
+       "TARGETPARAM": "card"
+      }
+     }
+    ],
+    "TABLE": "mxheurmpeklc8efg"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurssn1snx6tz",
+    "DISPLAY_NAME": "Command done",
+    "FEATURE": "",
+    "X": 1050,
+    "Y": 2040,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurstpljo9h3u",
+       "ARGVALUE": "{{$mxheurm9vsomr42u}}",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmciv22magu"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheursuo0388dye",
+    "DISPLAY_NAME": "Ask again",
+    "FEATURE": "",
+    "X": 1050,
+    "Y": 2180,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheursvb3aajdtd",
+       "ARGVALUE": "1",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmhrac0q1sy"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheursw7tmdg28t",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurslz3ixixb1",
+    "SOURCE_PORT": "true_output",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheursq50h3w06s",
+    "TARGET_PORT": "tbl_add",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheursx7u6hsthh",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheursq50h3w06s",
+    "SOURCE_PORT": "done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurssn1snx6tz",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheursy3ru8mbx6",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurssn1snx6tz",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheursuo0388dye",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_comparison",
+   "settings": {
+    "ID": "mxheurszjfurulzh",
+    "DISPLAY_NAME": "cmd = del?",
+    "FEATURE": "",
+    "X": 1200,
+    "Y": 1740,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurt0zkv72uuz",
+       "ARGVALUE": "{{$mxheurmazcjvpi49}}",
+       "TARGETPARAM": "operand1"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurt1d2v2x6j8",
+       "ARGVALUE": "=",
+       "TARGETPARAM": "operator"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurt2ipzyvoih",
+       "ARGVALUE": "del",
+       "TARGETPARAM": "operand2"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurt3zaz0ph59",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurslz3ixixb1",
+    "SOURCE_PORT": "false_output",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurszjfurulzh",
+    "TARGET_PORT": "comp",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurt4c68qt359",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheursuo0388dye",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurszjfurulzh",
+    "TARGET_PORT": "comp",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_table_delete",
+   "settings": {
+    "ID": "mxheurt5mxr5prpg",
+    "DISPLAY_NAME": "Delete card",
+    "FEATURE": "",
+    "X": 1350,
+    "Y": 1900,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [],
+    "TABLE": "mxheurmpeklc8efg",
+    "FIELD_NAME": "card",
+    "OPERATOR": "PL_FD_FIND_EQUAL",
+    "VALUE": "{{$mxheurmbhqsuh4xw}}"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurt6l2rolvrv",
+    "DISPLAY_NAME": "Command done",
+    "FEATURE": "",
+    "X": 1350,
+    "Y": 2040,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurt716ycjsm6",
+       "ARGVALUE": "{{$mxheurm9vsomr42u}}",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmciv22magu"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurt8tol09scq",
+    "DISPLAY_NAME": "Ask again",
+    "FEATURE": "",
+    "X": 1350,
+    "Y": 2180,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurt92v1qslwa",
+       "ARGVALUE": "1",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmhrac0q1sy"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurta17j7ho0t",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurszjfurulzh",
+    "SOURCE_PORT": "true_output",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurt5mxr5prpg",
+    "TARGET_PORT": "tbl_delete",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurtby958t4hc",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurt5mxr5prpg",
+    "SOURCE_PORT": "done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurt6l2rolvrv",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurtcc60x1ooo",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurt6l2rolvrv",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurt8tol09scq",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_comparison",
+   "settings": {
+    "ID": "mxheurtd7tmmj5sh",
+    "DISPLAY_NAME": "cmd = clear?",
+    "FEATURE": "",
+    "X": 1500,
+    "Y": 1740,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurtejgftgw2z",
+       "ARGVALUE": "{{$mxheurmazcjvpi49}}",
+       "TARGETPARAM": "operand1"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurtfsj3x51je",
+       "ARGVALUE": "=",
+       "TARGETPARAM": "operator"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurtgx1ryq2cj",
+       "ARGVALUE": "clear",
+       "TARGETPARAM": "operand2"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurthyhl2t5af",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurszjfurulzh",
+    "SOURCE_PORT": "false_output",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurtd7tmmj5sh",
+    "TARGET_PORT": "comp",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurti9npipx74",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurt8tol09scq",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurtd7tmmj5sh",
+    "TARGET_PORT": "comp",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_table_clear",
+   "settings": {
+    "ID": "mxheurtju9owk44y",
+    "DISPLAY_NAME": "Clear all cards",
+    "FEATURE": "",
+    "X": 1650,
+    "Y": 1900,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [],
+    "TABLE": "mxheurmpeklc8efg"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurtkc61t6sd7",
+    "DISPLAY_NAME": "Command done",
+    "FEATURE": "",
+    "X": 1650,
+    "Y": 2040,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurtlsw6oeo4t",
+       "ARGVALUE": "{{$mxheurm9vsomr42u}}",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmciv22magu"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurtm3ylrhmgn",
+    "DISPLAY_NAME": "Ask again",
+    "FEATURE": "",
+    "X": 1650,
+    "Y": 2180,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurtnlnmp3f4a",
+       "ARGVALUE": "1",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmhrac0q1sy"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurtooqfl1048",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurtd7tmmj5sh",
+    "SOURCE_PORT": "true_output",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurtju9owk44y",
+    "TARGET_PORT": "tbl_clear",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurtpcw3vwiw5",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurtju9owk44y",
+    "SOURCE_PORT": "done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurtkc61t6sd7",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurtqqgetk6fo",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurtkc61t6sd7",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurtm3ylrhmgn",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_comparison",
+   "settings": {
+    "ID": "mxheurtr0vm777j7",
+    "DISPLAY_NAME": "Event confirmed?",
+    "FEATURE": "",
+    "X": 1800,
+    "Y": 1740,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurts513121h1",
+       "ARGVALUE": "{{$mxheurm8xqsq432p}}",
+       "TARGETPARAM": "operand1"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurttlkfqubvp",
+       "ARGVALUE": "<>",
+       "TARGETPARAM": "operator"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurtu2wbk4xeg",
+       "ARGVALUE": "\"\"",
+       "TARGETPARAM": "operand2"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurtvjqh5y7sg",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurtd7tmmj5sh",
+    "SOURCE_PORT": "false_output",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurtr0vm777j7",
+    "TARGET_PORT": "comp",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurtw0e9dta0a",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurtm3ylrhmgn",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurtr0vm777j7",
+    "TARGET_PORT": "comp",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_table_delete",
+   "settings": {
+    "ID": "mxheurtxi3mrwbtm",
+    "DISPLAY_NAME": "Remove sent event",
+    "FEATURE": "",
+    "X": 1950,
+    "Y": 1900,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [],
+    "TABLE": "mxheurmrq4dvc13q",
+    "FIELD_NAME": "eid",
+    "OPERATOR": "PL_FD_FIND_EQUAL",
+    "VALUE": "{{$mxheurm8xqsq432p}}"
+   }
+  },
+  {
+   "id": "node_variable_set",
+   "settings": {
+    "ID": "mxheurtyf46d05xf",
+    "DISPLAY_NAME": "Send the next one",
+    "FEATURE": "",
+    "X": 1950,
+    "Y": 2040,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheurtziptl3ztw",
+       "ARGVALUE": "1",
+       "TARGETPARAM": "value"
+      }
+     }
+    ],
+    "VARIABLE": "mxheurmhrac0q1sy"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheuru0sjijv0hx",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurtr0vm777j7",
+    "SOURCE_PORT": "true_output",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurtxi3mrwbtm",
+    "TARGET_PORT": "tbl_delete",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheuru1m5f8ag0e",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurtxi3mrwbtm",
+    "SOURCE_PORT": "done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheurtyf46d05xf",
+    "TARGET_PORT": "set_value",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_comparison",
+   "settings": {
+    "ID": "mxheuru2vewrhgpb",
+    "DISPLAY_NAME": "More to do?",
+    "FEATURE": "",
+    "X": 2100,
+    "Y": 1740,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheuru3ujvauh44",
+       "ARGVALUE": "{{$mxheurmhrac0q1sy}}",
+       "TARGETPARAM": "operand1"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheuru4murecz78",
+       "ARGVALUE": "=",
+       "TARGETPARAM": "operator"
+      }
+     },
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheuru50hunux5w",
+       "ARGVALUE": "1",
+       "TARGETPARAM": "operand2"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheuru6xxfit5wm",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurtr0vm777j7",
+    "SOURCE_PORT": "false_output",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheuru2vewrhgpb",
+    "TARGET_PORT": "comp",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheuru7de25m7l8",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheurtyf46d05xf",
+    "SOURCE_PORT": "variable_set_done",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheuru2vewrhgpb",
+    "TARGET_PORT": "comp",
+    "ARGUMENTS": []
+   }
+  },
+  {
+   "id": "node_command_trigger",
+   "settings": {
+    "ID": "mxheuru8tsz5r1u4",
+    "DISPLAY_NAME": "Next request now",
+    "FEATURE": "",
+    "X": 2400,
+    "Y": 1740,
+    "INPUTS": [],
+    "OUTPUTS": [],
+    "GROUP": "",
+    "ARGUMENTS": [
+     {
+      "id": "node_argument",
+      "settings": {
+       "ID": "mxheuru9kuihd16o",
+       "ARGVALUE": "",
+       "TARGETPARAM": "data"
+      }
+     }
+    ],
+    "COMMAND": "mxheurmo5xmwqprq"
+   }
+  },
+  {
+   "id": "node_link",
+   "settings": {
+    "ID": "mxheurua7pajkg38",
+    "SOURCE": "",
+    "SOURCE_FEATURE": "mxheuru2vewrhgpb",
+    "SOURCE_PORT": "true_output",
+    "TARGET": "",
+    "TARGET_FEATURE": "mxheuru8tsz5r1u4",
+    "TARGET_PORT": "command_trigger",
+    "ARGUMENTS": []
+   }
+  }
+ ]
+}

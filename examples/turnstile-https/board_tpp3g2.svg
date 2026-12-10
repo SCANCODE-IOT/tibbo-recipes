@@ -1,0 +1,609 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 80 1329 1359" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="1389" height="1809" fill="#FFFFFF"/>
+<rect x="75" y="128" width="1294" height="736" fill="#17B884"/>
+<text transform="translate(1349,496.0) rotate(-90)" fill="#fff" font-size="26" font-weight="800" text-anchor="middle">TPP3W(G2)</text>
+<rect x="205" y="92" width="122" height="162" fill="#1E9AD6"/><rect x="216" y="108" width="100" height="132" fill="#14324D"/>
+<text x="266" y="180" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">RJ45</text>
+<rect x="132" y="92" width="64" height="64" fill="#14A57A" stroke="#fff" stroke-width="2"/>
+<text x="164" y="110" fill="#fff" font-size="12" font-weight="700" text-anchor="middle">+5V</text>
+<rect x="155" y="116" width="18" height="18" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="164" y="150" fill="#fff" font-size="11" font-weight="700" text-anchor="middle">OFF</text>
+<rect x="375" y="222" width="70" height="70" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="411" y="224" width="32" height="66" fill="#2B2B2B"/>
+<text transform="translate(398,274) rotate(-90)" fill="#fff" font-size="11" font-weight="700">PoE</text>
+<text transform="translate(432,276) rotate(-90)" fill="#fff" font-size="11" font-weight="700">S28</text>
+<title>Перемычки у RJ45: 2-3 (обычный тайл)</title>
+<rect x="116" y="303" width="330" height="150" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="281.0" y="383" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">WIRELESS</text>
+<rect x="1024" y="212" width="136" height="283" fill="none" stroke="#5FD8AE" stroke-width="2"/>
+<circle cx="1045.0" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="1060.5" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="1076.0" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="1091.5" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="1107.0" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="1122.5" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="1138.0" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="1045.0" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="1060.5" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="1076.0" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="1091.5" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="1107.0" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="1122.5" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="1138.0" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="1092.0" cy="335.5" r="16" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="1092.0" y="340.0" fill="#fff" font-size="12.5" font-weight="700" text-anchor="middle">S19</text>
+<text x="1092.0" y="373.5" fill="#fff" font-size="12.5" font-weight="700" text-anchor="middle">FULL</text>
+<text x="1092.0" y="453" fill="#fff" font-size="11.5" font-weight="700" text-anchor="middle" word-spacing="6">31 30 29 28</text>
+<rect x="1024" y="128" width="136" height="82" fill="none" stroke="#5FD8AE" stroke-width="2"/>
+<circle cx="1045.0" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="1060.5" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="1076.0" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="1091.5" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="1107.0" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="1122.5" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="1138.0" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="1092.0" cy="153" r="16" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="1092.0" y="157.5" fill="#fff" font-size="12.5" font-weight="700" text-anchor="middle">S20</text>
+<rect x="886" y="212" width="136" height="283" fill="none" stroke="#5FD8AE" stroke-width="2"/>
+<circle cx="907.0" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="922.5" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="938.0" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="953.5" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="969.0" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="984.5" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="1000.0" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="907.0" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="922.5" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="938.0" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="953.5" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="969.0" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="984.5" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="1000.0" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="954.0" cy="335.5" r="16" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="954.0" y="340.0" fill="#fff" font-size="12.5" font-weight="700" text-anchor="middle">S21</text>
+<text x="954.0" y="373.5" fill="#fff" font-size="12.5" font-weight="700" text-anchor="middle">FULL</text>
+<text x="954.0" y="391.5" fill="#fff" font-size="12.5" font-weight="700" text-anchor="middle">ADC</text>
+<text x="954.0" y="453" fill="#fff" font-size="11.5" font-weight="700" text-anchor="middle" word-spacing="6">43 42 41 40</text>
+<rect x="886" y="128" width="136" height="82" fill="none" stroke="#5FD8AE" stroke-width="2"/>
+<circle cx="907.0" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="922.5" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="938.0" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="953.5" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="969.0" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="984.5" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="1000.0" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="954.0" cy="153" r="16" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="954.0" y="157.5" fill="#fff" font-size="12.5" font-weight="700" text-anchor="middle">S22</text>
+<rect x="748" y="212" width="136" height="283" fill="none" stroke="#5FD8AE" stroke-width="2"/>
+<circle cx="769.0" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="784.5" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="800.0" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="815.5" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="831.0" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="846.5" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="862.0" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="769.0" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="784.5" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="800.0" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="815.5" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="831.0" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="846.5" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="862.0" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="816.0" cy="335.5" r="16" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="816.0" y="340.0" fill="#fff" font-size="12.5" font-weight="700" text-anchor="middle">S23</text>
+<text x="816.0" y="373.5" fill="#fff" font-size="12.5" font-weight="700" text-anchor="middle">LINES A,B</text>
+<text x="816.0" y="453" fill="#fff" font-size="11.5" font-weight="700" text-anchor="middle" word-spacing="6">– – 55 54</text>
+<rect x="748" y="128" width="136" height="82" fill="none" stroke="#5FD8AE" stroke-width="2"/>
+<circle cx="769.0" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="784.5" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="800.0" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="815.5" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="831.0" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="846.5" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="862.0" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="816.0" cy="153" r="16" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="816.0" y="157.5" fill="#fff" font-size="12.5" font-weight="700" text-anchor="middle">S24</text>
+<rect x="610" y="212" width="136" height="283" fill="none" stroke="#5FD8AE" stroke-width="2"/>
+<circle cx="631.0" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="646.5" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="662.0" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="677.5" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="693.0" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="708.5" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="724.0" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="631.0" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="646.5" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="662.0" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="677.5" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="693.0" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="708.5" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="724.0" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="678.0" cy="335.5" r="16" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="678.0" y="340.0" fill="#fff" font-size="12.5" font-weight="700" text-anchor="middle">S25</text>
+<text x="678.0" y="373.5" fill="#fff" font-size="12.5" font-weight="700" text-anchor="middle">LINE A ONLY</text>
+<text x="678.0" y="453" fill="#fff" font-size="11.5" font-weight="700" text-anchor="middle" word-spacing="6">– – – 44</text>
+<rect x="610" y="128" width="136" height="82" fill="none" stroke="#5FD8AE" stroke-width="2"/>
+<circle cx="631.0" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="646.5" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="662.0" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="677.5" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="693.0" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="708.5" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="724.0" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="678.0" cy="153" r="16" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="678.0" y="157.5" fill="#fff" font-size="12.5" font-weight="700" text-anchor="middle">S26</text>
+<rect x="472" y="212" width="136" height="283" fill="none" stroke="#5FD8AE" stroke-width="2"/>
+<circle cx="493.0" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="508.5" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="524.0" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="539.5" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="555.0" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="570.5" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="586.0" cy="232" r="2.6" fill="#0B3D2E"/>
+<circle cx="493.0" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="508.5" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="524.0" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="539.5" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="555.0" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="570.5" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="586.0" cy="475" r="2.6" fill="#0B3D2E"/>
+<circle cx="540.0" cy="335.5" r="16" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="540.0" y="340.0" fill="#fff" font-size="12.5" font-weight="700" text-anchor="middle">S27</text>
+<text x="540.0" y="373.5" fill="#fff" font-size="12.5" font-weight="700" text-anchor="middle">NO IO LINES</text>
+<text x="540.0" y="391.5" fill="#fff" font-size="12.5" font-weight="700" text-anchor="middle">PoE</text>
+<rect x="472" y="128" width="136" height="82" fill="none" stroke="#5FD8AE" stroke-width="2"/>
+<circle cx="493.0" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="508.5" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="524.0" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="539.5" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="555.0" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="570.5" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="586.0" cy="188" r="2.6" fill="#0B3D2E"/>
+<circle cx="540.0" cy="153" r="16" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="540.0" y="157.5" fill="#fff" font-size="12.5" font-weight="700" text-anchor="middle">S28</text>
+<rect x="334" y="128" width="136" height="82" fill="none" stroke="#5FD8AE" stroke-width="2"/>
+<circle cx="402.0" cy="153" r="16" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="402.0" y="157.5" fill="#fff" font-size="12.5" font-weight="700" text-anchor="middle">S29</text>
+<text x="402.0" y="192" fill="#fff" font-size="10.5" font-weight="700" text-anchor="middle">ТОЛЬКО #37 (RF)</text>
+<g><title>#08 Wiegand and clock/data reader port (M1S)
+Сокеты: S1
+ser.num = 0
+OUT: S1.A → PL_IO_NUM_9_TX0
+W1: S1.B → PL_IO_NUM_8_RX0
+CTRL: S1.C → PL_IO_NUM_0
+W0&amp;1: S1.D → PL_IO_NUM_16_INT0
+Потребление: +5V 20 мА</title>
+<rect x="200" y="502" width="128" height="273" rx="3" fill="#2F8FE3"/>
+<rect x="215.2" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="215.2" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="237.6" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="237.6" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="260.0" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="260.0" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="282.4" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="282.4" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="304.8" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="304.8" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<path d="M227,527 H315 V750 H213 V541 Z" fill="#141414"/>
+<path d="M213,541 L227,527 V541 Z" fill="#2F8FE3"/>
+<g transform="translate(264.0,638.5) rotate(-90)">
+<text x="-103.5" y="41.0" fill="#fff" font-size="30" font-weight="800">#08</text>
+<text x="-41.7" y="13.0" fill="#fff" font-size="10.5" font-weight="600">WIEGAND AND</text>
+<text x="-41.7" y="26.0" fill="#fff" font-size="10.5" font-weight="600">CLOCK/DATA</text>
+<text x="-41.7" y="39.0" fill="#fff" font-size="10.5" font-weight="600">READER PORT</text>
+<rect x="93.5" y="-39.0" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="-30.0" fill="#fff" font-size="8.5" text-anchor="end">OUT</text>
+<rect x="93.5" y="-18.5" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="-9.5" fill="#fff" font-size="8.5" text-anchor="end">W1</text>
+<rect x="93.5" y="2.0" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="11.0" fill="#fff" font-size="8.5" text-anchor="end">CTRL</text>
+<rect x="93.5" y="22.5" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="31.5" fill="#fff" font-size="8.5" text-anchor="end">W0&amp;1</text>
+</g>
+</g>
+<g><title>#08 Wiegand and clock/data reader port (M1S)
+Сокеты: S5
+ser.num = 1
+OUT: S5.A → PL_IO_NUM_11_TX1
+W1: S5.B → PL_IO_NUM_10_RX1
+CTRL: S5.C → PL_IO_NUM_1
+W0&amp;1: S5.D → PL_IO_NUM_17_INT1
+Потребление: +5V 20 мА</title>
+<rect x="476" y="502" width="128" height="273" rx="3" fill="#2F8FE3"/>
+<rect x="491.2" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="491.2" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="513.6" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="513.6" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="536.0" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="536.0" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="558.4" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="558.4" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="580.8" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="580.8" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<path d="M503,527 H591 V750 H489 V541 Z" fill="#141414"/>
+<path d="M489,541 L503,527 V541 Z" fill="#2F8FE3"/>
+<g transform="translate(540.0,638.5) rotate(-90)">
+<text x="-103.5" y="41.0" fill="#fff" font-size="30" font-weight="800">#08</text>
+<text x="-41.7" y="13.0" fill="#fff" font-size="10.5" font-weight="600">WIEGAND AND</text>
+<text x="-41.7" y="26.0" fill="#fff" font-size="10.5" font-weight="600">CLOCK/DATA</text>
+<text x="-41.7" y="39.0" fill="#fff" font-size="10.5" font-weight="600">READER PORT</text>
+<rect x="93.5" y="-39.0" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="-30.0" fill="#fff" font-size="8.5" text-anchor="end">OUT</text>
+<rect x="93.5" y="-18.5" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="-9.5" fill="#fff" font-size="8.5" text-anchor="end">W1</text>
+<rect x="93.5" y="2.0" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="11.0" fill="#fff" font-size="8.5" text-anchor="end">CTRL</text>
+<rect x="93.5" y="22.5" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="31.5" fill="#fff" font-size="8.5" text-anchor="end">W0&amp;1</text>
+</g>
+</g>
+<g><title>#08 Wiegand and clock/data reader port (M1S)
+Сокеты: S9
+ser.num = 2
+OUT: S9.A → PL_IO_NUM_13_TX2
+W1: S9.B → PL_IO_NUM_12_RX2
+CTRL: S9.C → PL_IO_NUM_2
+W0&amp;1: S9.D → PL_IO_NUM_18_INT2
+Потребление: +5V 20 мА</title>
+<rect x="752" y="502" width="128" height="273" rx="3" fill="#2F8FE3"/>
+<rect x="767.2" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="767.2" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="789.6" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="789.6" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="812.0" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="812.0" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="834.4" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="834.4" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="856.8" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="856.8" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<path d="M779,527 H867 V750 H765 V541 Z" fill="#141414"/>
+<path d="M765,541 L779,527 V541 Z" fill="#2F8FE3"/>
+<g transform="translate(816.0,638.5) rotate(-90)">
+<text x="-103.5" y="41.0" fill="#fff" font-size="30" font-weight="800">#08</text>
+<text x="-41.7" y="13.0" fill="#fff" font-size="10.5" font-weight="600">WIEGAND AND</text>
+<text x="-41.7" y="26.0" fill="#fff" font-size="10.5" font-weight="600">CLOCK/DATA</text>
+<text x="-41.7" y="39.0" fill="#fff" font-size="10.5" font-weight="600">READER PORT</text>
+<rect x="93.5" y="-39.0" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="-30.0" fill="#fff" font-size="8.5" text-anchor="end">OUT</text>
+<rect x="93.5" y="-18.5" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="-9.5" fill="#fff" font-size="8.5" text-anchor="end">W1</text>
+<rect x="93.5" y="2.0" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="11.0" fill="#fff" font-size="8.5" text-anchor="end">CTRL</text>
+<rect x="93.5" y="22.5" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="31.5" fill="#fff" font-size="8.5" text-anchor="end">W0&amp;1</text>
+</g>
+</g>
+<g><title>#08 Wiegand and clock/data reader port (M1S)
+Сокеты: S13
+ser.num = 3
+OUT: S13.A → PL_IO_NUM_15_TX3
+W1: S13.B → PL_IO_NUM_14_RX3
+CTRL: S13.C → PL_IO_NUM_3
+W0&amp;1: S13.D → PL_IO_NUM_19_INT3
+Потребление: +5V 20 мА</title>
+<rect x="1028" y="502" width="128" height="273" rx="3" fill="#2F8FE3"/>
+<rect x="1043.2" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="1043.2" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="1065.6" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="1065.6" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="1088.0" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="1088.0" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="1110.4" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="1110.4" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="1132.8" y="509" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<rect x="1132.8" y="757" width="8" height="11" fill="#1C62A8" opacity=".75"/>
+<path d="M1055,527 H1143 V750 H1041 V541 Z" fill="#141414"/>
+<path d="M1041,541 L1055,527 V541 Z" fill="#2F8FE3"/>
+<g transform="translate(1092.0,638.5) rotate(-90)">
+<text x="-103.5" y="41.0" fill="#fff" font-size="30" font-weight="800">#08</text>
+<text x="-41.7" y="13.0" fill="#fff" font-size="10.5" font-weight="600">WIEGAND AND</text>
+<text x="-41.7" y="26.0" fill="#fff" font-size="10.5" font-weight="600">CLOCK/DATA</text>
+<text x="-41.7" y="39.0" fill="#fff" font-size="10.5" font-weight="600">READER PORT</text>
+<rect x="93.5" y="-39.0" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="-30.0" fill="#fff" font-size="8.5" text-anchor="end">OUT</text>
+<rect x="93.5" y="-18.5" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="-9.5" fill="#fff" font-size="8.5" text-anchor="end">W1</text>
+<rect x="93.5" y="2.0" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="11.0" fill="#fff" font-size="8.5" text-anchor="end">CTRL</text>
+<rect x="93.5" y="22.5" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="31.5" fill="#fff" font-size="8.5" text-anchor="end">W0&amp;1</text>
+</g>
+</g>
+<g><title>#20 Nine terminal blocks (C2)
+Сокеты: S2, S4</title>
+<rect x="197" y="782" width="272" height="124" fill="#EE6A2C"/>
+<rect x="197" y="894" width="272" height="12" fill="#B8461A"/>
+<rect x="207" y="802" width="252" height="78" rx="3" fill="#141414"/>
+<text x="451" y="832" fill="#fff" font-size="24" font-weight="800" text-anchor="end">#20</text>
+<text x="215" y="852" fill="#fff" font-size="10.5" font-weight="600">NINE TERMINAL BLOCKS</text>
+</g>
+<g><title>#20 Nine terminal blocks (C2)
+Сокеты: S6, S8</title>
+<rect x="473" y="782" width="272" height="124" fill="#EE6A2C"/>
+<rect x="473" y="894" width="272" height="12" fill="#B8461A"/>
+<rect x="483" y="802" width="252" height="78" rx="3" fill="#141414"/>
+<text x="727" y="832" fill="#fff" font-size="24" font-weight="800" text-anchor="end">#20</text>
+<text x="491" y="852" fill="#fff" font-size="10.5" font-weight="600">NINE TERMINAL BLOCKS</text>
+</g>
+<g><title>#20 Nine terminal blocks (C2)
+Сокеты: S10, S12</title>
+<rect x="749" y="782" width="272" height="124" fill="#EE6A2C"/>
+<rect x="749" y="894" width="272" height="12" fill="#B8461A"/>
+<rect x="759" y="802" width="252" height="78" rx="3" fill="#141414"/>
+<text x="1003" y="832" fill="#fff" font-size="24" font-weight="800" text-anchor="end">#20</text>
+<text x="767" y="852" fill="#fff" font-size="10.5" font-weight="600">NINE TERMINAL BLOCKS</text>
+</g>
+<g><title>#20 Nine terminal blocks (C2)
+Сокеты: S14, S16</title>
+<rect x="1025" y="782" width="272" height="124" fill="#EE6A2C"/>
+<rect x="1025" y="894" width="272" height="12" fill="#B8461A"/>
+<rect x="1035" y="802" width="252" height="78" rx="3" fill="#141414"/>
+<text x="1279" y="832" fill="#fff" font-size="24" font-weight="800" text-anchor="end">#20</text>
+<text x="1043" y="852" fill="#fff" font-size="10.5" font-weight="600">NINE TERMINAL BLOCKS</text>
+</g>
+<g><title>#03_1 Two low-power relays (configuration 1) (M1S)
+Сокеты: S3
+RL1: S3.A → PL_IO_NUM_32
+RL2: S3.B → PL_IO_NUM_33
+Потребление: +5V 60 мА</title>
+<rect x="338" y="502" width="128" height="273" rx="3" fill="#E2463F"/>
+<rect x="353.2" y="509" width="8" height="11" fill="#A9231D" opacity=".75"/>
+<rect x="353.2" y="757" width="8" height="11" fill="#A9231D" opacity=".75"/>
+<rect x="375.6" y="509" width="8" height="11" fill="#A9231D" opacity=".75"/>
+<rect x="375.6" y="757" width="8" height="11" fill="#A9231D" opacity=".75"/>
+<rect x="398.0" y="509" width="8" height="11" fill="#A9231D" opacity=".75"/>
+<rect x="398.0" y="757" width="8" height="11" fill="#A9231D" opacity=".75"/>
+<rect x="420.4" y="509" width="8" height="11" fill="#A9231D" opacity=".75"/>
+<rect x="420.4" y="757" width="8" height="11" fill="#A9231D" opacity=".75"/>
+<rect x="442.8" y="509" width="8" height="11" fill="#A9231D" opacity=".75"/>
+<rect x="442.8" y="757" width="8" height="11" fill="#A9231D" opacity=".75"/>
+<path d="M365,527 H453 V750 H351 V541 Z" fill="#141414"/>
+<path d="M351,541 L365,527 V541 Z" fill="#E2463F"/>
+<g transform="translate(402.0,638.5) rotate(-90)">
+<text x="-103.5" y="41.0" fill="#fff" font-size="30" font-weight="800">#03_1</text>
+<text x="-103.5" y="-4.0" fill="#fff" font-size="10.5" font-weight="600">TWO LOW-POWER RELAYS</text>
+<text x="-103.5" y="9.0" fill="#fff" font-size="10.5" font-weight="600">(CONFIGURATION 1)</text>
+<rect x="93.5" y="-39.0" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="-30.0" fill="#fff" font-size="8.5" text-anchor="end">RL1</text>
+<rect x="93.5" y="-11.0" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="-2.0" fill="#fff" font-size="8.5" text-anchor="end">RL2</text>
+</g>
+</g>
+<g><title>#03_1 Two low-power relays (configuration 1) (M1S)
+Сокеты: S11
+RL1: S11.A → PL_IO_NUM_36
+RL2: S11.B → PL_IO_NUM_37
+Потребление: +5V 60 мА</title>
+<rect x="890" y="502" width="128" height="273" rx="3" fill="#E2463F"/>
+<rect x="905.2" y="509" width="8" height="11" fill="#A9231D" opacity=".75"/>
+<rect x="905.2" y="757" width="8" height="11" fill="#A9231D" opacity=".75"/>
+<rect x="927.6" y="509" width="8" height="11" fill="#A9231D" opacity=".75"/>
+<rect x="927.6" y="757" width="8" height="11" fill="#A9231D" opacity=".75"/>
+<rect x="950.0" y="509" width="8" height="11" fill="#A9231D" opacity=".75"/>
+<rect x="950.0" y="757" width="8" height="11" fill="#A9231D" opacity=".75"/>
+<rect x="972.4" y="509" width="8" height="11" fill="#A9231D" opacity=".75"/>
+<rect x="972.4" y="757" width="8" height="11" fill="#A9231D" opacity=".75"/>
+<rect x="994.8" y="509" width="8" height="11" fill="#A9231D" opacity=".75"/>
+<rect x="994.8" y="757" width="8" height="11" fill="#A9231D" opacity=".75"/>
+<path d="M917,527 H1005 V750 H903 V541 Z" fill="#141414"/>
+<path d="M903,541 L917,527 V541 Z" fill="#E2463F"/>
+<g transform="translate(954.0,638.5) rotate(-90)">
+<text x="-103.5" y="41.0" fill="#fff" font-size="30" font-weight="800">#03_1</text>
+<text x="-103.5" y="-4.0" fill="#fff" font-size="10.5" font-weight="600">TWO LOW-POWER RELAYS</text>
+<text x="-103.5" y="9.0" fill="#fff" font-size="10.5" font-weight="600">(CONFIGURATION 1)</text>
+<rect x="93.5" y="-39.0" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="-30.0" fill="#fff" font-size="8.5" text-anchor="end">RL1</text>
+<rect x="93.5" y="-11.0" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="-2.0" fill="#fff" font-size="8.5" text-anchor="end">RL2</text>
+</g>
+</g>
+<g><title>#54 Four dry contact inputs (M1S)
+Сокеты: S7
+-IN1: S7.A → PL_IO_NUM_34
+-IN2: S7.B → PL_IO_NUM_35
+-IN3: S7.C → PL_IO_NUM_5
+-IN4: S7.D → PL_IO_NUM_21_INT5
+Потребление: +5V 40 мА</title>
+<rect x="614" y="502" width="128" height="273" rx="3" fill="#8CC63F"/>
+<rect x="629.2" y="509" width="8" height="11" fill="#5E9A18" opacity=".75"/>
+<rect x="629.2" y="757" width="8" height="11" fill="#5E9A18" opacity=".75"/>
+<rect x="651.6" y="509" width="8" height="11" fill="#5E9A18" opacity=".75"/>
+<rect x="651.6" y="757" width="8" height="11" fill="#5E9A18" opacity=".75"/>
+<rect x="674.0" y="509" width="8" height="11" fill="#5E9A18" opacity=".75"/>
+<rect x="674.0" y="757" width="8" height="11" fill="#5E9A18" opacity=".75"/>
+<rect x="696.4" y="509" width="8" height="11" fill="#5E9A18" opacity=".75"/>
+<rect x="696.4" y="757" width="8" height="11" fill="#5E9A18" opacity=".75"/>
+<rect x="718.8" y="509" width="8" height="11" fill="#5E9A18" opacity=".75"/>
+<rect x="718.8" y="757" width="8" height="11" fill="#5E9A18" opacity=".75"/>
+<path d="M641,527 H729 V750 H627 V541 Z" fill="#141414"/>
+<path d="M627,541 L641,527 V541 Z" fill="#8CC63F"/>
+<g transform="translate(678.0,638.5) rotate(-90)">
+<text x="-103.5" y="41.0" fill="#fff" font-size="30" font-weight="800">#54</text>
+<text x="-41.7" y="26.0" fill="#fff" font-size="10.5" font-weight="600">FOUR DRY</text>
+<text x="-41.7" y="39.0" fill="#fff" font-size="10.5" font-weight="600">CONTACT INPUTS</text>
+<rect x="93.5" y="-39.0" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="-30.0" fill="#fff" font-size="8.5" text-anchor="end">-IN1</text>
+<rect x="93.5" y="-18.5" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="-9.5" fill="#fff" font-size="8.5" text-anchor="end">-IN2</text>
+<rect x="93.5" y="2.0" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="11.0" fill="#fff" font-size="8.5" text-anchor="end">-IN3</text>
+<rect x="93.5" y="22.5" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="31.5" fill="#fff" font-size="8.5" text-anchor="end">-IN4</text>
+</g>
+</g>
+<g><title>#54 Four dry contact inputs (M1S)
+Сокеты: S15
+-IN1: S15.A → PL_IO_NUM_38
+-IN2: S15.B → PL_IO_NUM_39
+-IN3: S15.C → PL_IO_NUM_7
+-IN4: S15.D → PL_IO_NUM_23_INT7
+Потребление: +5V 40 мА</title>
+<rect x="1166" y="502" width="128" height="273" rx="3" fill="#8CC63F"/>
+<rect x="1181.2" y="509" width="8" height="11" fill="#5E9A18" opacity=".75"/>
+<rect x="1181.2" y="757" width="8" height="11" fill="#5E9A18" opacity=".75"/>
+<rect x="1203.6" y="509" width="8" height="11" fill="#5E9A18" opacity=".75"/>
+<rect x="1203.6" y="757" width="8" height="11" fill="#5E9A18" opacity=".75"/>
+<rect x="1226.0" y="509" width="8" height="11" fill="#5E9A18" opacity=".75"/>
+<rect x="1226.0" y="757" width="8" height="11" fill="#5E9A18" opacity=".75"/>
+<rect x="1248.4" y="509" width="8" height="11" fill="#5E9A18" opacity=".75"/>
+<rect x="1248.4" y="757" width="8" height="11" fill="#5E9A18" opacity=".75"/>
+<rect x="1270.8" y="509" width="8" height="11" fill="#5E9A18" opacity=".75"/>
+<rect x="1270.8" y="757" width="8" height="11" fill="#5E9A18" opacity=".75"/>
+<path d="M1193,527 H1281 V750 H1179 V541 Z" fill="#141414"/>
+<path d="M1179,541 L1193,527 V541 Z" fill="#8CC63F"/>
+<g transform="translate(1230.0,638.5) rotate(-90)">
+<text x="-103.5" y="41.0" fill="#fff" font-size="30" font-weight="800">#54</text>
+<text x="-41.7" y="26.0" fill="#fff" font-size="10.5" font-weight="600">FOUR DRY</text>
+<text x="-41.7" y="39.0" fill="#fff" font-size="10.5" font-weight="600">CONTACT INPUTS</text>
+<rect x="93.5" y="-39.0" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="-30.0" fill="#fff" font-size="8.5" text-anchor="end">-IN1</text>
+<rect x="93.5" y="-18.5" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="-9.5" fill="#fff" font-size="8.5" text-anchor="end">-IN2</text>
+<rect x="93.5" y="2.0" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="11.0" fill="#fff" font-size="8.5" text-anchor="end">-IN3</text>
+<rect x="93.5" y="22.5" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="31.5" fill="#fff" font-size="8.5" text-anchor="end">-IN4</text>
+</g>
+</g>
+<g><title>#09 Low-power 5V supply, 12V input (M1S)
+Сокеты: S17
+SDWN: S17.A → PL_IO_NUM_24
+Выдаёт: +5V 700 мА</title>
+<rect x="1166" y="217" width="128" height="273" rx="3" fill="#F2C230"/>
+<rect x="1181.2" y="224" width="8" height="11" fill="#C99A00" opacity=".75"/>
+<rect x="1181.2" y="472" width="8" height="11" fill="#C99A00" opacity=".75"/>
+<rect x="1203.6" y="224" width="8" height="11" fill="#C99A00" opacity=".75"/>
+<rect x="1203.6" y="472" width="8" height="11" fill="#C99A00" opacity=".75"/>
+<rect x="1226.0" y="224" width="8" height="11" fill="#C99A00" opacity=".75"/>
+<rect x="1226.0" y="472" width="8" height="11" fill="#C99A00" opacity=".75"/>
+<rect x="1248.4" y="224" width="8" height="11" fill="#C99A00" opacity=".75"/>
+<rect x="1248.4" y="472" width="8" height="11" fill="#C99A00" opacity=".75"/>
+<rect x="1270.8" y="224" width="8" height="11" fill="#C99A00" opacity=".75"/>
+<rect x="1270.8" y="472" width="8" height="11" fill="#C99A00" opacity=".75"/>
+<path d="M1193,242 H1281 V465 H1179 V256 Z" fill="#141414"/>
+<path d="M1179,256 L1193,242 V256 Z" fill="#F2C230"/>
+<g transform="translate(1230.0,353.5) rotate(90)">
+<text x="-103.5" y="41.0" fill="#fff" font-size="30" font-weight="800">#09</text>
+<text x="-41.7" y="13.0" fill="#fff" font-size="10.5" font-weight="600">LOW-POWER 5V</text>
+<text x="-41.7" y="26.0" fill="#fff" font-size="10.5" font-weight="600">SUPPLY, 12V</text>
+<text x="-41.7" y="39.0" fill="#fff" font-size="10.5" font-weight="600">INPUT</text>
+<rect x="93.5" y="-39.0" width="10" height="10" fill="none" stroke="#fff" stroke-width="1.3"/>
+<text x="89.5" y="-30.0" fill="#fff" font-size="8.5" text-anchor="end">SDWN</text>
+</g>
+</g>
+<g><title>#18 Power input (C1)
+Сокеты: S18</title>
+<rect x="1163" y="86" width="134" height="124" fill="#EE6A2C"/>
+<rect x="1163" y="86" width="134" height="12" fill="#B8461A"/>
+<rect x="1173" y="108" width="114" height="78" rx="3" fill="#141414"/>
+<text x="1279" y="138" fill="#fff" font-size="24" font-weight="800" text-anchor="end">#18</text>
+<text x="1181" y="158" fill="#fff" font-size="10.5" font-weight="600">POWER INPUT</text>
+</g>
+<text x="75" y="934" font-size="18" font-weight="800" fill="#222">Подключение к CPU</text>
+<text x="75" y="960" font-size="12" font-weight="700" fill="#666">Сокет</text>
+<text x="175" y="960" font-size="12" font-weight="700" fill="#666">Tibbit</text>
+<text x="260" y="960" font-size="12" font-weight="700" fill="#666">Назначение</text>
+<text x="555" y="960" font-size="12" font-weight="700" fill="#666">Линии → PL_IO_NUM_*</text>
+<text x="1219" y="960" font-size="12" font-weight="700" fill="#666">UART · +5 В</text>
+<line x1="75" x2="1369" y1="966" y2="966" stroke="#CCC"/>
+<rect x="75" y="968" width="1294" height="23" fill="#F6F7F8"/>
+<rect x="175" y="973" width="10" height="10" fill="#2F8FE3"/>
+<text x="75" y="983" font-size="12.5" font-weight="700" fill="#222">S1</text>
+<text x="191" y="983" font-size="12.5" font-weight="700" fill="#222">#08</text>
+<text x="260" y="983" font-size="12" fill="#333">Wiegand and clock/data reader port</text>
+<text x="555" y="983" font-size="11.5" fill="#333" font-family="Menlo,Consolas,monospace">OUT→9_TX0 · W1→8_RX0 · CTRL→0 · W0&amp;1→16_INT0</text>
+<text x="1219" y="983" font-size="12" fill="#333">ser.num 0 · 20 мА</text>
+<rect x="175" y="998" width="10" height="10" fill="#E2463F"/>
+<text x="75" y="1008" font-size="12.5" font-weight="700" fill="#222">S3</text>
+<text x="191" y="1008" font-size="12.5" font-weight="700" fill="#222">#03_1</text>
+<text x="260" y="1008" font-size="12" fill="#333">Two low-power relays (configuration 1)</text>
+<text x="555" y="1008" font-size="11.5" fill="#333" font-family="Menlo,Consolas,monospace">RL1→32 · RL2→33</text>
+<text x="1219" y="1008" font-size="12" fill="#333">60 мА</text>
+<rect x="75" y="1018" width="1294" height="23" fill="#F6F7F8"/>
+<rect x="175" y="1023" width="10" height="10" fill="#2F8FE3"/>
+<text x="75" y="1033" font-size="12.5" font-weight="700" fill="#222">S5</text>
+<text x="191" y="1033" font-size="12.5" font-weight="700" fill="#222">#08</text>
+<text x="260" y="1033" font-size="12" fill="#333">Wiegand and clock/data reader port</text>
+<text x="555" y="1033" font-size="11.5" fill="#333" font-family="Menlo,Consolas,monospace">OUT→11_TX1 · W1→10_RX1 · CTRL→1 · W0&amp;1→17_INT1</text>
+<text x="1219" y="1033" font-size="12" fill="#333">ser.num 1 · 20 мА</text>
+<rect x="175" y="1048" width="10" height="10" fill="#8CC63F"/>
+<text x="75" y="1058" font-size="12.5" font-weight="700" fill="#222">S7</text>
+<text x="191" y="1058" font-size="12.5" font-weight="700" fill="#222">#54</text>
+<text x="260" y="1058" font-size="12" fill="#333">Four dry contact inputs</text>
+<text x="555" y="1058" font-size="11.5" fill="#333" font-family="Menlo,Consolas,monospace">-IN1→34 · -IN2→35 · -IN3→5 · -IN4→21_INT5</text>
+<text x="1219" y="1058" font-size="12" fill="#333">40 мА</text>
+<rect x="75" y="1068" width="1294" height="23" fill="#F6F7F8"/>
+<rect x="175" y="1073" width="10" height="10" fill="#2F8FE3"/>
+<text x="75" y="1083" font-size="12.5" font-weight="700" fill="#222">S9</text>
+<text x="191" y="1083" font-size="12.5" font-weight="700" fill="#222">#08</text>
+<text x="260" y="1083" font-size="12" fill="#333">Wiegand and clock/data reader port</text>
+<text x="555" y="1083" font-size="11.5" fill="#333" font-family="Menlo,Consolas,monospace">OUT→13_TX2 · W1→12_RX2 · CTRL→2 · W0&amp;1→18_INT2</text>
+<text x="1219" y="1083" font-size="12" fill="#333">ser.num 2 · 20 мА</text>
+<rect x="175" y="1098" width="10" height="10" fill="#E2463F"/>
+<text x="75" y="1108" font-size="12.5" font-weight="700" fill="#222">S11</text>
+<text x="191" y="1108" font-size="12.5" font-weight="700" fill="#222">#03_1</text>
+<text x="260" y="1108" font-size="12" fill="#333">Two low-power relays (configuration 1)</text>
+<text x="555" y="1108" font-size="11.5" fill="#333" font-family="Menlo,Consolas,monospace">RL1→36 · RL2→37</text>
+<text x="1219" y="1108" font-size="12" fill="#333">60 мА</text>
+<rect x="75" y="1118" width="1294" height="23" fill="#F6F7F8"/>
+<rect x="175" y="1123" width="10" height="10" fill="#2F8FE3"/>
+<text x="75" y="1133" font-size="12.5" font-weight="700" fill="#222">S13</text>
+<text x="191" y="1133" font-size="12.5" font-weight="700" fill="#222">#08</text>
+<text x="260" y="1133" font-size="12" fill="#333">Wiegand and clock/data reader port</text>
+<text x="555" y="1133" font-size="11.5" fill="#333" font-family="Menlo,Consolas,monospace">OUT→15_TX3 · W1→14_RX3 · CTRL→3 · W0&amp;1→19_INT3</text>
+<text x="1219" y="1133" font-size="12" fill="#333">ser.num 3 · 20 мА</text>
+<rect x="175" y="1148" width="10" height="10" fill="#8CC63F"/>
+<text x="75" y="1158" font-size="12.5" font-weight="700" fill="#222">S15</text>
+<text x="191" y="1158" font-size="12.5" font-weight="700" fill="#222">#54</text>
+<text x="260" y="1158" font-size="12" fill="#333">Four dry contact inputs</text>
+<text x="555" y="1158" font-size="11.5" fill="#333" font-family="Menlo,Consolas,monospace">-IN1→38 · -IN2→39 · -IN3→7 · -IN4→23_INT7</text>
+<text x="1219" y="1158" font-size="12" fill="#333">40 мА</text>
+<rect x="75" y="1168" width="1294" height="23" fill="#F6F7F8"/>
+<rect x="175" y="1173" width="10" height="10" fill="#F2C230"/>
+<text x="75" y="1183" font-size="12.5" font-weight="700" fill="#222">S17</text>
+<text x="191" y="1183" font-size="12.5" font-weight="700" fill="#222">#09</text>
+<text x="260" y="1183" font-size="12" fill="#333">Low-power 5V supply, 12V input</text>
+<text x="555" y="1183" font-size="11.5" fill="#333" font-family="Menlo,Consolas,monospace">SDWN→24</text>
+<text x="1219" y="1183" font-size="12" fill="#333">даёт +5V 700 мА</text>
+<text x="75" y="1231" font-size="18" font-weight="800" fill="#1B8A5A">Питание +5 В: потребление 470 мА из 700 мА - загрузка 67%</text>
+<rect x="75" y="1243" width="1294" height="34" fill="#F1F3F4"/>
+<rect x="75" y="1243" width="1294.0" height="34" fill="#E3F5EC" stroke="#1B8A5A" stroke-width="1.5"/>
+<rect x="75.0" y="1247" width="257.8" height="26" fill="#5B6770"><title>плата TPP3 Gen2: 140 мА</title></rect>
+<text x="80.0" y="1264" fill="#fff" font-size="11" font-weight="600">плата TPP3 Gen2</text>
+<rect x="333.8" y="1247" width="91.4" height="26" fill="#2F8FE3"><title>зуммер: 50 мА</title></rect>
+<text x="338.8" y="1264" fill="#fff" font-size="11" font-weight="600">зуммер</text>
+<rect x="426.2" y="1247" width="36.0" height="26" fill="#8CC63F"><title>#08 S1: 20 мА</title></rect>
+<rect x="463.2" y="1247" width="36.0" height="26" fill="#E2463F"><title>#08 S5: 20 мА</title></rect>
+<rect x="500.2" y="1247" width="36.0" height="26" fill="#F2C230"><title>#08 S9: 20 мА</title></rect>
+<rect x="537.1" y="1247" width="36.0" height="26" fill="#9B59B6"><title>#08 S13: 20 мА</title></rect>
+<rect x="574.1" y="1247" width="109.9" height="26" fill="#16A3A3"><title>#03_1 S3: 60 мА</title></rect>
+<text x="579.1" y="1264" fill="#fff" font-size="11" font-weight="600">#03_1 S3</text>
+<rect x="685.0" y="1247" width="109.9" height="26" fill="#EE6A2C"><title>#03_1 S11: 60 мА</title></rect>
+<text x="690.0" y="1264" fill="#fff" font-size="11" font-weight="600">#03_1 S11</text>
+<rect x="795.9" y="1247" width="72.9" height="26" fill="#5B6770"><title>#54 S7: 40 мА</title></rect>
+<text x="800.9" y="1264" fill="#fff" font-size="11" font-weight="600">#54 S7</text>
+<rect x="869.9" y="1247" width="72.9" height="26" fill="#2F8FE3"><title>#54 S15: 40 мА</title></rect>
+<text x="874.9" y="1264" fill="#fff" font-size="11" font-weight="600">#54 S15</text>
+<rect x="75.0" y="1289" width="12" height="12" fill="#5B6770"/>
+<text x="93.0" y="1299" font-size="12.5" fill="#333">плата TPP3 Gen2 - 140 мА</text>
+<rect x="398.5" y="1289" width="12" height="12" fill="#2F8FE3"/>
+<text x="416.5" y="1299" font-size="12.5" fill="#333">зуммер - 50 мА</text>
+<rect x="722.0" y="1289" width="12" height="12" fill="#8CC63F"/>
+<text x="740.0" y="1299" font-size="12.5" fill="#333">#08 S1 - 20 мА</text>
+<rect x="1045.5" y="1289" width="12" height="12" fill="#E2463F"/>
+<text x="1063.5" y="1299" font-size="12.5" fill="#333">#08 S5 - 20 мА</text>
+<rect x="75.0" y="1309" width="12" height="12" fill="#F2C230"/>
+<text x="93.0" y="1319" font-size="12.5" fill="#333">#08 S9 - 20 мА</text>
+<rect x="398.5" y="1309" width="12" height="12" fill="#9B59B6"/>
+<text x="416.5" y="1319" font-size="12.5" fill="#333">#08 S13 - 20 мА</text>
+<rect x="722.0" y="1309" width="12" height="12" fill="#16A3A3"/>
+<text x="740.0" y="1319" font-size="12.5" fill="#333">#03_1 S3 - 60 мА</text>
+<rect x="1045.5" y="1309" width="12" height="12" fill="#EE6A2C"/>
+<text x="1063.5" y="1319" font-size="12.5" fill="#333">#03_1 S11 - 60 мА</text>
+<rect x="75.0" y="1329" width="12" height="12" fill="#5B6770"/>
+<text x="93.0" y="1339" font-size="12.5" fill="#333">#54 S7 - 40 мА</text>
+<rect x="398.5" y="1329" width="12" height="12" fill="#2F8FE3"/>
+<text x="416.5" y="1339" font-size="12.5" fill="#333">#54 S15 - 40 мА</text>
+<text x="75" y="1365" font-size="13" fill="#333"><tspan font-weight="700">Источники:</tspan> #09 S17 (12 В) - 700 мА</text>
+<text x="75" y="1419" font-size="14" font-weight="700" fill="#1B8A5A">Ошибок и предупреждений нет</text>
+</svg>
