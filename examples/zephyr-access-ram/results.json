@@ -1,0 +1,34 @@
+{
+  "environment": "renode",
+  "board": "tpp3g2",
+  "runs": [
+    {
+      "image": "primary",
+      "seconds": 1800,
+      "signals": 1200,
+      "written": 1200,
+      "full": 0,
+      "dropped": 0,
+      "initial": 0,
+      "deleted": 0,
+      "ack": 0,
+      "final": 1200,
+      "capacity": 5000,
+      "reboot_crc": true
+    },
+    {
+      "image": "test-ca",
+      "seconds": 180,
+      "signals": 360,
+      "written": 253,
+      "full": 107,
+      "dropped": 0,
+      "initial": 4800,
+      "deleted": 54,
+      "ack": 54,
+      "final": 4999,
+      "capacity": 5000,
+      "tls_sessions": 54
+    }
+  ]
+}
