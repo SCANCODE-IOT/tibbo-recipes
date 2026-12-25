@@ -32,6 +32,10 @@
 | 21 | [Счётчик посетителей на модуле EM510](21-people-counter/) - Два ИК-луча: вход и выход по часам, журнал во внешней флеш-памяти, страница и CSV. Для своего устройства на модуле. | EM510 | - |
 | 22 | [Гирлянды и подсветка по закату: расписание и световые эффекты](22-festive-lighting/) - Контроллер сам считает закат для вашего города, включает две группы 230 В через реле в щите и три одноцветные ленты 12 В с эффектами (RGB-ленты с общим плюсом не подходят); в ночь на 1 января - до утра. | TPP2(G2) | - |
 
+## Инженерный практикум
+
+[СКУД на TPP3W(G2) с Zephyr](examples/zephyr-access-ram/) — экономия 4 428 Б RAM, автономные тесты на ПК и результаты нагрузки в Renode.
+
 ## Принципы
 
 - **Самое доступное, что решает задачу.** По умолчанию - плата TPP2(G2) и источник #09 от 12 В; более дорогие блоки - только там, где без них нельзя, и с объяснением в README рецепта.
@@ -84,6 +88,10 @@ When does this beat designing your own PCB, and when not? See [Build a custom de
 | 22 | [Festive and facade lighting by sunset: schedule and light effects](22-festive-lighting/) | TPP2(G2) | - |
 
 Every project builds with the TIDE compiler with no errors, and AppBlocks variants build with the Tibbo cloud compiler. An AppBlocks variant is simpler than the TIDE one: each recipe lists the differences. Connectors are chosen so that the AppBlocks editor does not flag any socket (power Tibbits #09/#10 use #18, the #29 sensor sits next to #00-3). All recipes were tested on Scancode hardware except 11 (MCP on LTPP3(G2)), 17 (OSS with your own server) and 18 (lab analyzer and LIS); the "Проверка" line of each recipe says what was checked. Still verify the kit on a bench before deployment: devices and settings differ from site to site. Recipe 17 is for the Tibbo OSS station rather than a TPS board: a Docker server plus a patch to the official Tibbo firmware.
+
+## Engineering lab
+
+[Access control on TPP3W(G2) with Zephyr](examples/zephyr-access-ram/) — saving 4,428 bytes of RAM, offline exercises and Renode load measurements.
 
 ## Versions
 
